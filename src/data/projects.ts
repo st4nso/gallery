@@ -80,36 +80,7 @@ export type Project = {
 };
 
 
-const legacy = (
-  folder: string,
-  file: string
-) => {
 
-  const encodedFolder =
-    folder
-      .split('/')
-      .map(encodeURIComponent)
-      .join('/');
-
-
-  const encodedFile =
-    file
-      .split('/')
-      .map(encodeURIComponent)
-      .join('/');
-
-
-  return (
-    `https://raw.githubusercontent.com/`
-    +
-    `st4nso/portifolio/main/`
-    +
-    `src/assets/ensaios/`
-    +
-    `${encodedFolder}/${encodedFile}`
-  );
-
-};
 
 
 
@@ -610,32 +581,26 @@ export const projects: Project[] = [
       'IRL trabalha a posição simultânea de observador e observado. A câmera acompanha um personagem pela cidade enquanto sua atenção permanece capturada pela tela.',
 
     hero:
-      legacy(
-        'irl',
-        'foto10.jpg'
-      ),
+      '/images/irl/foto10.jpg',
 
     fieldImage:
-      legacy(
-        'irl',
-        'foto3.jpg'
-      ),
+      '/images/irl/foto3.jpg',
 
     /*
     foto10 é hero e não se repete.
     */
 
     gallery: [
-      legacy('irl', 'foto11.jpg'),
-      legacy('irl', 'foto14.jpg'),
-      legacy('irl', 'foto15.jpg'),
-      legacy('irl', 'foto17.jpg'),
-      legacy('irl', 'foto18.jpg'),
-      legacy('irl', 'foto19.jpg'),
-      legacy('irl', 'foto3.jpg'),
-      legacy('irl', 'foto4.jpg'),
-      legacy('irl', 'foto5.jpg'),
-      legacy('irl', 'foto9.jpg')
+      '/images/irl/foto11.jpg',
+      '/images/irl/foto14.jpg',
+      '/images/irl/foto15.jpg',
+      '/images/irl/foto17.jpg',
+      '/images/irl/foto18.jpg',
+      '/images/irl/foto19.jpg',
+      '/images/irl/foto3.jpg',
+      '/images/irl/foto4.jpg',
+      '/images/irl/foto5.jpg',
+      '/images/irl/foto9.jpg'
     ],
 
     nextProject:
@@ -1130,27 +1095,21 @@ export const projects: Project[] = [
       'Fotografias promocionais para Sem Doc, de Viken.',
 
     hero:
-      legacy(
-        'sem doc',
-        'foto1.jpg'
-      ),
+      '/images/sem-doc/foto1.jpg',
 
     fieldImage:
-      legacy(
-        'sem doc',
-        'foto3.jpg'
-      ),
+      '/images/sem-doc/foto3.jpg',
 
     gallery: [
-      legacy('sem doc', 'foto1.jpg'),
-      legacy('sem doc', 'foto10.jpg'),
-      legacy('sem doc', 'foto2.jpg'),
-      legacy('sem doc', 'foto3.jpg'),
-      legacy('sem doc', 'foto4.jpg'),
-      legacy('sem doc', 'foto5.jpg'),
-      legacy('sem doc', 'foto6.jpg'),
-      legacy('sem doc', 'foto7.jpg'),
-      legacy('sem doc', 'foto9.jpg')
+      '/images/sem-doc/foto1.jpg',
+      '/images/sem-doc/foto10.jpg',
+      '/images/sem-doc/foto2.jpg',
+      '/images/sem-doc/foto3.jpg',
+      '/images/sem-doc/foto4.jpg',
+      '/images/sem-doc/foto5.jpg',
+      '/images/sem-doc/foto6.jpg',
+      '/images/sem-doc/foto7.jpg',
+      '/images/sem-doc/foto9.jpg'
     ],
 
     credits: [
@@ -1671,16 +1630,10 @@ export const projects: Project[] = [
       'Editorial desenvolvido para o projeto de conclusão de Gika Corbane, articulando cultura digital, ciberespaço e referências de Serial Experiments Lain.',
 
     hero:
-      legacy(
-        'sentinel',
-        'IMG_5018.JPG'
-      ),
+      '/images/sentinel/IMG_5018.JPG',
 
     fieldImage:
-      legacy(
-        'sentinel',
-        'IMG_5019 limiar.jpg'
-      ),
+      '/images/sentinel/IMG_5019 limiar.jpg',
 
     /*
     IMG_5018 é hero.
@@ -1688,25 +1641,13 @@ export const projects: Project[] = [
     */
 
     gallery: [
-      legacy(
-        'sentinel',
-        'IMG_5019 limiar.jpg'
-      ),
+      '/images/sentinel/IMG_5019 limiar.jpg',
 
-      legacy(
-        'sentinel',
-        'IMG_5281.JPG'
-      ),
+      '/images/sentinel/IMG_5281.JPG',
 
-      legacy(
-        'sentinel',
-        'IMG_5371.JPG'
-      ),
+      '/images/sentinel/IMG_5371.JPG',
 
-      legacy(
-        'sentinel',
-        'IMG_5472.JPG'
-      )
+      '/images/sentinel/IMG_5472.JPG'
     ],
 
     credits: [
