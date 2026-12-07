@@ -240,7 +240,26 @@ function getHref(slug: string) {
     .field-fallback { width: 100%; min-height: 105px; padding: 12px; display: flex; align-items: flex-end; border: 1px solid var(--line); }
     .field-fallback span { font-size: clamp(17px,1.5vw,26px); line-height: .9; font-weight: 540; letter-spacing: -.04em; }
 
+    .zoom-bar {
+      position: fixed; right: 24px; bottom: 24px; z-index: 5000;
+      display: flex; align-items: center; gap: 2px; padding: 4px;
+      border: 1px solid rgba(17,17,15,.12); border-radius: 999px;
+      background: rgba(238,238,234,.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      user-select: none;
+    }
+    .zoom-bar button {
+      appearance: none; -webkit-appearance: none; border: 0; background: transparent; color: var(--ink);
+      font: inherit; cursor: pointer; border-radius: 999px; height: 32px;
+    }
+    .zoom-bar button:hover { background: rgba(17,17,15,.07); }
+    .zoom-bar button:disabled { color: rgba(17,17,15,.25); cursor: default; background: transparent; }
+    .zoom-btn { width: 32px; font-size: 16px; line-height: 1; }
+    .zoom-value { min-width: 48px; padding: 0 6px; font-size: 10px; font-variant-numeric: tabular-nums; }
+    .zoom-fit { padding: 0 12px; font-size: 9px; letter-spacing: .02em; }
+    .zoom-divider { width: 1px; height: 18px; margin: 0 2px; background: rgba(17,17,15,.14); }
+
     @media (max-width: 900px) {
+      .zoom-bar { display: none; }
       body { overflow-y: auto; }
       .field-viewport { position: relative; inset: auto; height: auto; overflow: visible; touch-action: pan-y; cursor: default; }
       .field-stage { position: relative; width: 100%; height: auto; transform: none !important; padding: 40px 16px; }
@@ -350,6 +369,14 @@ function getHref(slug: string) {
     </div>
   </main>
 
+  <div class="zoom-bar" id="zoom-bar" aria-label="Zoom do campo">
+    <button type="button" class="zoom-btn" data-zoom="out" aria-label="Diminuir zoom">−</button>
+    <button type="button" class="zoom-value" data-zoom="reset" aria-label="Voltar ao zoom normal" title="Voltar a 100%">100%</button>
+    <button type="button" class="zoom-btn" data-zoom="in" aria-label="Aumentar zoom">+</button>
+    <span class="zoom-divider" aria-hidden="true"></span>
+    <button type="button" class="zoom-fit" data-zoom="fit" aria-label="Ver o campo inteiro" title="Ver tudo">VER TUDO</button>
+  </div>
+
   <script>
     // Script de navegação e arraste do campo infinito (Desktop)
     const viewport = document.getElementById('field-viewport');
@@ -359,26 +386,107 @@ function getHref(slug: string) {
       let isDragging = false;
       let startX = 0;
       let startY = 0;
-      let posX = -200; // Posição inicial centrada opcional
+      let posX = -200; // Posição inicial
       let posY = -150;
+      let scale = 1;
+
+      const MIN_SCALE = 0.35;
+      const MAX_SCALE = 1.6;
+      const STEP = 1.2; // cada clique aumenta/diminui 20%
 
       const stageWidth = parseInt(stage.dataset.stageWidth || '2900');
       const stageHeight = parseInt(stage.dataset.stageHeight || '2000');
 
-      function updateTransform() {
-        const maxLeft = window.innerWidth - 300;
-        const maxTop = window.innerHeight - 300;
-        
-        posX = Math.max(Math.min(posX, maxLeft), -stageWidth + 300);
-        posY = Math.max(Math.min(posY, maxTop), -stageHeight + 300);
+      const zoomBar = document.getElementById('zoom-bar');
+      const zoomValue = zoomBar?.querySelector('[data-zoom="reset"]');
+      const zoomIn = zoomBar?.querySelector('[data-zoom="in"]');
+      const zoomOut = zoomBar?.querySelector('[data-zoom="out"]');
 
-        stage.style.transform = `translate3d(${posX}px, ${posY}px, 0)`;
+      function updateTransform() {
+        const vw = viewport.clientWidth;
+        const vh = viewport.clientHeight;
+        const w = stageWidth * scale;
+        const h = stageHeight * scale;
+
+        // Se o campo inteiro cabe na tela, centraliza; senão limita o arraste
+        if (w <= vw) posX = (vw - w) / 2;
+        else posX = Math.max(Math.min(posX, vw - 300), -w + 300);
+
+        if (h <= vh) posY = (vh - h) / 2;
+        else posY = Math.max(Math.min(posY, vh - 300), -h + 300);
+
+        stage.style.transform = `translate3d(${posX}px, ${posY}px, 0) scale(${scale})`;
+
+        if (zoomValue) zoomValue.textContent = Math.round(scale * 100) + '%';
+        if (zoomIn) zoomIn.disabled = scale >= MAX_SCALE - 0.001;
+        if (zoomOut) zoomOut.disabled = scale <= MIN_SCALE + 0.001;
+      }
+
+      // Aplica o zoom mantendo fixo o ponto (cx, cy) da tela
+      function setScale(next, cx, cy) {
+        const clamped = Math.max(MIN_SCALE, Math.min(MAX_SCALE, next));
+        if (cx === undefined) cx = viewport.clientWidth / 2;
+        if (cy === undefined) cy = viewport.clientHeight / 2;
+        posX = cx - (cx - posX) * (clamped / scale);
+        posY = cy - (cy - posY) * (clamped / scale);
+        scale = clamped;
+        updateTransform();
+      }
+
+      function fitAll() {
+        const s = Math.min(viewport.clientWidth / stageWidth, viewport.clientHeight / stageHeight) * 0.95;
+        scale = Math.max(MIN_SCALE, Math.min(MAX_SCALE, s));
+        posX = (viewport.clientWidth - stageWidth * scale) / 2;
+        posY = (viewport.clientHeight - stageHeight * scale) / 2;
+        updateTransform();
       }
 
       updateTransform();
 
+      zoomBar?.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-zoom]');
+        if (!btn) return;
+        const action = btn.dataset.zoom;
+        if (action === 'in') setScale(scale * STEP);
+        if (action === 'out') setScale(scale / STEP);
+        if (action === 'reset') setScale(1);
+        if (action === 'fit') fitAll();
+      });
+
+      // Pinça no trackpad / Ctrl + roda do mouse: zoom no ponto do cursor
+      viewport.addEventListener('wheel', (e) => {
+        if (e.ctrlKey || e.metaKey) {
+          e.preventDefault();
+          const rect = viewport.getBoundingClientRect();
+          setScale(scale * Math.exp(-e.deltaY * 0.01), e.clientX - rect.left, e.clientY - rect.top);
+        } else {
+          // Rolagem normal (ou dois dedos no trackpad) move o campo
+          e.preventDefault();
+          posX -= e.deltaX;
+          posY -= e.deltaY;
+          updateTransform();
+        }
+      }, { passive: false });
+
+      // Atalhos de teclado: + e − (e 0 para voltar a 100%)
+      window.addEventListener('keydown', (e) => {
+        if (e.target instanceof HTMLInputElement) return;
+        if (e.key === '+' || e.key === '=') setScale(scale * STEP);
+        if (e.key === '-' || e.key === '_') setScale(scale / STEP);
+        if (e.key === '0') setScale(1);
+      });
+
+      window.addEventListener('resize', updateTransform);
+
+      let moved = false;
+      let downX = 0;
+      let downY = 0;
+
       viewport.addEventListener('mousedown', (e) => {
         isDragging = true;
+        moved = false;
+        downX = e.clientX;
+        downY = e.clientY;
         viewport.classList.add('is-dragging');
         startX = e.clientX - posX;
         startY = e.clientY - posY;
@@ -388,6 +496,7 @@ function getHref(slug: string) {
         if (!isDragging) return;
         posX = e.clientX - startX;
         posY = e.clientY - startY;
+        if (Math.abs(e.clientX - downX) + Math.abs(e.clientY - downY) > 6) moved = true;
         updateTransform();
       });
 
@@ -395,6 +504,11 @@ function getHref(slug: string) {
         isDragging = false;
         viewport.classList.remove('is-dragging');
       });
+
+      // Evita abrir um projeto sem querer ao terminar um arraste em cima dele
+      viewport.addEventListener('click', (e) => {
+        if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; }
+      }, true);
     }
   </script>
 </body>

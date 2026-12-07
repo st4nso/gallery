@@ -7,6 +7,20 @@ const indexProjects =
     project =>
       project.slug !== 'scroll'
   );
+
+/*
+Área de cada projeto, usada nos filtros MODA / MÚSICA / ARQUIVO.
+Vem do campo `zone` em src/data/projects.ts.
+*/
+const areaOf = (
+  zone?: string
+) => {
+
+  if (zone === 'scroll' || zone === 'fashion') return 'moda';
+  if (zone === 'music' || zone === 'live') return 'música';
+  return 'arquivo';
+
+};
 ---
 
 <!doctype html>
@@ -565,6 +579,18 @@ const indexProjects =
 
     }
 
+
+    .filters-divider {
+      width: 1px;
+      height: 20px;
+      margin: 0 4px;
+      background: var(--line);
+    }
+
+    .filter--area {
+      color: var(--ink);
+      font-weight: 600;
+    }
 
     .filter.active {
 
@@ -2057,6 +2083,15 @@ const indexProjects =
         </button>
 
 
+        <button class="filter filter--area" type="button" data-filter="moda">MODA</button>
+
+        <button class="filter filter--area" type="button" data-filter="música">MÚSICA</button>
+
+        <button class="filter filter--area" type="button" data-filter="arquivo">ARQUIVO</button>
+
+        <span class="filters-divider" aria-hidden="true"></span>
+
+
         <button
           class="filter"
 
@@ -2144,7 +2179,7 @@ const indexProjects =
         "
 
         data-category="
-          fotografia direção de arte styling
+          moda fotografia direção de arte styling
           edição design editorial
         "
       >
@@ -2214,7 +2249,10 @@ const indexProjects =
               }
 
               data-category={
-                project.categories
+                [
+                  ...project.categories,
+                  areaOf(project.zone)
+                ]
                   .join(
                     ' '
                   )
@@ -2326,7 +2364,7 @@ const indexProjects =
               "
 
               href="
-                https://nstagram.com/stanso__
+                https://instagram.com/stanso__
               "
 
               target="_blank"

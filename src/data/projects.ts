@@ -69,6 +69,7 @@ export type Project = {
 
   zone?:
     | 'scroll'
+    | 'fashion'
     | 'music'
     | 'live'
     | 'archive';
@@ -1279,7 +1280,7 @@ export const projects: Project[] = [
       z: 4
     },
 
-    zone: 'archive'
+    zone: 'fashion'
   },
 
 
@@ -1384,7 +1385,7 @@ export const projects: Project[] = [
       z: 2
     },
 
-    zone: 'live'
+    zone: 'music'
   },
 
 
@@ -1486,7 +1487,7 @@ export const projects: Project[] = [
       z: 2
     },
 
-    zone: 'live'
+    zone: 'fashion'
   },
 
 
@@ -1705,7 +1706,7 @@ export const projects: Project[] = [
       z: 1
     },
 
-    zone: 'archive'
+    zone: 'fashion'
   },
 
 
@@ -1795,7 +1796,7 @@ export const projects: Project[] = [
       z: 1
     },
 
-    zone: 'archive'
+    zone: 'fashion'
   }
 
 ];
