@@ -1,5 +1,6 @@
 ---
-import { projects } from '../../data/projects';
+import Seo from '../../components/Seo.astro';
+import { projects, seoDescription } from '../../data/projects';
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -229,6 +230,14 @@ const visualizerId =
     I’M SO PROUD OF U — STANSO
   </title>
 
+  <Seo
+    title={`${project.title} — STANSO`}
+    description={seoDescription(project)}
+    image={`/og/${project.slug}.jpg`}
+    canonical={`/projetos/${project.slug}/`}
+    type="article"
+  />
+
   <style>
 
     :root {
@@ -319,6 +328,12 @@ const visualizerId =
 
     .brand {
       font-weight: 630;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
     }
 
     .back {
@@ -948,12 +963,11 @@ const visualizerId =
       STANSO
     </a>
 
-    <a
-      href="/campo"
-      class="back"
-    >
-      ← CAMPO
-    </a>
+    <nav class="header-nav" aria-label="Navegação principal">
+      <a href="/campo" class="back">← CAMPO</a>
+      <a href="/indice" class="back">ÍNDICE</a>
+      <a href="/indice#sobre" class="back">CONTATO</a>
+    </nav>
 
   </header>
 

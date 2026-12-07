@@ -1,0 +1,54 @@
+---
+/*
+  Tags de busca (Google) e de prévia de link (WhatsApp, Instagram, iMessage...).
+  Use dentro do <head> de cada página:
+
+    <Seo title="PALATO — STANSO" description="..." image="/og/palato.jpg" />
+
+  - image: caminho de uma imagem em public/ (de preferência 1200x630, JPG)
+  - canonical: endereço principal da página (opcional)
+*/
+interface Props {
+  title: string;
+  description?: string;
+  image?: string;
+  canonical?: string;
+  type?: string;
+}
+
+const site = Astro.site ?? new URL('https://stanso.com.br');
+
+const {
+  title,
+  description = 'Lucas Stanso — fotografia de moda, direção de arte e styling. São Paulo, Brasil.',
+  image = '/og/default.jpg',
+  canonical,
+  type = 'website'
+} = Astro.props;
+
+const pageUrl = new URL(canonical ?? Astro.url.pathname, site).href;
+const imageUrl = new URL(encodeURI(image), site).href;
+---
+
+<meta name="description" content={description} />
+<link rel="canonical" href={pageUrl} />
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="theme-color" content="#f2f2ee" />
+
+<meta property="og:site_name" content="STANSO" />
+<meta property="og:type" content={type} />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={pageUrl} />
+<meta property="og:image" content={imageUrl} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={imageUrl} />

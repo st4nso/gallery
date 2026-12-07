@@ -1,4 +1,5 @@
 ---
+import Seo from '../components/Seo.astro';
 import { projects } from '../data/projects';
 
 
@@ -40,14 +41,15 @@ const areaOf = (
     "
   />
 
-  <meta
-    name="description"
-    content="Índice de projetos de Lucas Stanso."
-  />
-
   <title>
-    STANSO — ÍNDICE
+    ÍNDICE — STANSO
   </title>
+
+  <Seo
+    title="ÍNDICE — STANSO"
+    description="Todos os projetos de Lucas Stanso: editoriais de moda, fotografia para música e arquivo. Contato e informações."
+    canonical="/indice/"
+  />
 
 
   <style>

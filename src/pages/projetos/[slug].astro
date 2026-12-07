@@ -1,5 +1,6 @@
 ---
-import { projects } from '../../data/projects';
+import Seo from '../../components/Seo.astro';
+import { projects, seoDescription } from '../../data/projects';
 import { scrollContent } from '../../data/scroll';
 
 
@@ -237,6 +238,14 @@ const randomGalleryData =
     {project.title} — STANSO
   </title>
 
+  <Seo
+    title={`${project.title} — STANSO`}
+    description={seoDescription(project)}
+    image={`/og/${project.slug}.jpg`}
+    canonical={`/projetos/${project.slug}/`}
+    type="article"
+  />
+
 
   <style>
 
@@ -448,6 +457,12 @@ const randomGalleryData =
         630;
     }
 
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
 
     .back {
       color:
@@ -3176,6 +3191,51 @@ const randomGalleryData =
 
     }
 
+
+    /*
+    Navegação "próximo editorial" no celular
+    (sem isso a página transbordava para o lado)
+    */
+    @media (max-width: 760px) {
+
+      .sequence-link {
+        min-height: 118px;
+        padding: 20px 0;
+        grid-template-columns: minmax(0, 1fr) 22px;
+        grid-template-rows: auto auto auto;
+        column-gap: 15px;
+        row-gap: 10px;
+      }
+
+      .sequence-label {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        font-size: 8px;
+      }
+
+      .sequence-title {
+        grid-column: 1;
+        grid-row: 2;
+        font-size: clamp(20px, 5.7vw, 25px);
+        white-space: normal;
+      }
+
+      .sequence-meta {
+        grid-column: 1;
+        grid-row: 3;
+        justify-self: start;
+        max-width: 100%;
+        font-size: 8px;
+        text-align: left;
+      }
+
+      .sequence-arrow {
+        grid-column: 2;
+        grid-row: 2;
+      }
+
+    }
+
   </style>
 
 </head>
@@ -3194,12 +3254,11 @@ const randomGalleryData =
     </a>
 
 
-    <a
-      href="/campo"
-      class="back"
-    >
-      ← CAMPO
-    </a>
+    <nav class="header-nav" aria-label="Navegação principal">
+      <a href="/campo" class="back">← CAMPO</a>
+      <a href="/indice" class="back">ÍNDICE</a>
+      <a href="/indice#sobre" class="back">CONTATO</a>
+    </nav>
 
   </header>
 

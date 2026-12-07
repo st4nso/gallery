@@ -515,7 +515,6 @@ export const projects: Project[] = [
       '/images/feed/_M2A9685.jpg',
       '/images/feed/_M2A9677-Editar.jpg',
       '/images/feed/_M2A9689.jpg',
-      '/images/feed/_M2A9623.jpg',
       '/images/feed/_M2A9647.jpg',
       '/images/feed/_M2A9696.jpg',
       '/images/feed/_M2A9680.jpg'
@@ -2213,3 +2212,32 @@ export const scrollChildren =
     (project) =>
       project.relation === 'scroll'
   );
+
+
+
+/*
+Texto curto usado pelo Google e pela prévia de link
+(WhatsApp, Instagram...). Usa a descrição do projeto
+ou, se ela estiver vazia, tipo, ano e créditos.
+*/
+export const seoDescription = (
+  project: Project
+) => {
+
+  const base =
+    project.description
+    ||
+    [
+      `${project.type}, ${project.year}.`,
+      ...project.credits.map(
+        (credit) =>
+          `${credit.label}: ${credit.value}.`
+      )
+    ].join(' ');
+
+  return base.length > 180
+    ? base.slice(0, 177).replace(/\s+\S*$/, '') + '…'
+    : base;
+
+};
+

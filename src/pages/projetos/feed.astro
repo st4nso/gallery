@@ -1,5 +1,6 @@
 ---
-import { projects } from '../../data/projects';
+import Seo from '../../components/Seo.astro';
+import { projects, seoDescription } from '../../data/projects';
 
 const project = projects.find((item) => item.slug === 'feed');
 
@@ -63,6 +64,14 @@ const advertising = [
   />
 
   <title>FEED — STANSO</title>
+
+  <Seo
+    title={`${project.title} — STANSO`}
+    description={seoDescription(project)}
+    image={`/og/${project.slug}.jpg`}
+    canonical={`/projetos/${project.slug}/`}
+    type="article"
+  />
 
   <style>
 
@@ -158,6 +167,12 @@ const advertising = [
 
     .brand {
       font-weight: 630;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
     }
 
     .back {
@@ -1515,12 +1530,11 @@ const advertising = [
       STANSO
     </a>
 
-    <a
-      href="/campo"
-      class="back"
-    >
-      ← CAMPO
-    </a>
+    <nav class="header-nav" aria-label="Navegação principal">
+      <a href="/campo" class="back">← CAMPO</a>
+      <a href="/indice" class="back">ÍNDICE</a>
+      <a href="/indice#sobre" class="back">CONTATO</a>
+    </nav>
 
   </header>
 
