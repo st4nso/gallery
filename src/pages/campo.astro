@@ -245,6 +245,9 @@ function getHref(slug: string) {
       .field-viewport { position: relative; inset: auto; height: auto; overflow: visible; touch-action: pan-y; cursor: default; }
       .field-stage { position: relative; width: 100%; height: auto; transform: none !important; padding: 40px 16px; }
       .field-item { position: relative; left: auto !important; top: auto !important; width: 100% !important; margin-bottom: 80px; }
+      /* No celular a capa mostra a foto inteira, na proporção original, ocupando a largura toda */
+      .field-media { height: auto; }
+      .field-media img, .field-media video { height: auto; object-fit: contain; object-position: center; display: block; }
     }
   </style>
 </head>

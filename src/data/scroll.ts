@@ -526,17 +526,6 @@ Os quatro editoriais coexistem dentro desse sistema e utilizam a publicação co
 
       {
         type:
-          'image',
-
-        src:
-          '/images/scroll/publicacao/plt.jpg',
-
-        alt:
-          'Páginas do editorial PLT na revista Scroll'
-      },
-
-      {
-        type:
           'video',
 
         src:
