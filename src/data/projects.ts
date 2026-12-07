@@ -976,6 +976,11 @@ export const projects: Project[] = [
       },
 
       {
+        label: 'Produção de moda',
+        value: 'Malu Perez'
+      },
+
+      {
         label: 'Maquiagem',
         value: 'Mimi de Maria'
       },
