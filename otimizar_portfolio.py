@@ -178,8 +178,8 @@ def gerar_miniaturas_e_previas():
 
         foto = abrir(projeto["capa_campo"])
         if foto:
-            foto.thumbnail((1000, 1000), Image.Resampling.LANCZOS)
-            foto.save(IMAGENS / "_campo" / f"{slug}.webp", "WEBP", quality=80, method=6)
+            foto.thumbnail((1600, 1600), Image.Resampling.LANCZOS)
+            foto.save(IMAGENS / "_campo" / f"{slug}.webp", "WEBP", quality=78, method=6)
 
         foto = abrir(PREVIA_PREFERIDA.get(slug, projeto["previa"]))
         if foto:
