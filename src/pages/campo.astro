@@ -1,5 +1,7 @@
 ---
 import Seo from '../components/Seo.astro';
+import fs from 'node:fs';
+import path from 'node:path';
 import { projects } from '../data/projects';
 
 const STAGE_WIDTH = 2900;
@@ -150,6 +152,12 @@ function getField(project: typeof projects[number]) {
 function getFieldImage(project: typeof projects[number]) {
   if (project.slug === 'scroll') {
     return '';
+  }
+  // Miniatura leve gerada por otimizar_portfolio.py (public/images/_campo/<slug>.webp).
+  // Se ainda não existir, usa a imagem normal do projeto.
+  const thumb = `/images/_campo/${project.slug}.webp`;
+  if (fs.existsSync(path.join(process.cwd(), 'public', thumb))) {
+    return thumb;
   }
   if (project.randomHero && project.gallery?.length) {
     return project.gallery[0];

@@ -190,24 +190,24 @@ export const projects: Project[] = [
       'NOMOFOBIA parte da hiperconectividade e da dependência das telas para construir uma situação de diagnóstico. A linguagem hospitalar transforma o corpo em paciente, produto e interface, enquanto dispositivos, monitoramento e encenação aproximam cuidado, controle e consumo de imagem.',
 
     hero:
-      '/images/nomofobia/nomofobia-1.jpg',
+      '/images/nomofobia/nomofobia-1.webp',
 
     fieldImage:
-      '/images/nomofobia/nomofobia-3.jpg',
+      '/images/nomofobia/nomofobia-3.webp',
 
     gallery: [
-      '/images/nomofobia/nomofobia-2.jpg',
-      '/images/nomofobia/nomofobia-3.jpg',
-      '/images/nomofobia/nomofobia-4.jpg',
-      '/images/nomofobia/nomofobia-5.jpg',
-      '/images/nomofobia/nomofobia-6.jpg',
-      '/images/nomofobia/nomofobia-7.jpg',
-      '/images/nomofobia/nomofobia-8.jpg',
-      '/images/nomofobia/nomofobia-9.jpg',
+      '/images/nomofobia/nomofobia-2.webp',
+      '/images/nomofobia/nomofobia-3.webp',
+      '/images/nomofobia/nomofobia-4.webp',
+      '/images/nomofobia/nomofobia-5.webp',
+      '/images/nomofobia/nomofobia-6.webp',
+      '/images/nomofobia/nomofobia-7.webp',
+      '/images/nomofobia/nomofobia-8.webp',
+      '/images/nomofobia/nomofobia-9.webp',
       '/images/nomofobia/nomofobia-10.webp',
-      '/images/nomofobia/nomofobia-11.jpg',
-      '/images/nomofobia/nomofobia-12.jpg',
-      '/images/nomofobia/nomofobia-13.jpg'
+      '/images/nomofobia/nomofobia-11.webp',
+      '/images/nomofobia/nomofobia-12.webp',
+      '/images/nomofobia/nomofobia-13.webp'
     ],
 
     galleryLayout: [
@@ -349,18 +349,18 @@ export const projects: Project[] = [
       'PLT parte da modelagem como linguagem visual. O editorial aproxima roupa, molde e experimento para construir silhuetas entre o vestível e o protótipo. Papel kraft, fita, impressão e volume aparecem como matéria de imagem e como estrutura de moda.',
 
     hero:
-      '/images/plt/IMG_0131.jpg',
+      '/images/plt/IMG_0131.webp',
 
     fieldImage:
-      '/images/plt/IMG_0131.jpg',
+      '/images/plt/IMG_0131.webp',
 
     gallery: [
-      '/images/plt/IMG_0119.jpg',
-      '/images/plt/IMG_0099.jpg',
-      '/images/plt/IMG_0090.jpg',
-      '/images/plt/IMG_0024.jpg',
-      '/images/plt/IMG_0060.jpg',
-      '/images/plt/IMG_0031-2.jpg'
+      '/images/plt/IMG_0119.webp',
+      '/images/plt/IMG_0099.webp',
+      '/images/plt/IMG_0090.webp',
+      '/images/plt/IMG_0024.webp',
+      '/images/plt/IMG_0060.webp',
+      '/images/plt/IMG_0031-2.webp'
     ],
 
     galleryLayout: [
@@ -476,19 +476,19 @@ export const projects: Project[] = [
       'Partindo da estética do still fotográfico, FEED observa a transformação do produto em conteúdo visual destinado à circulação, ao engajamento e à produção de desejo.',
 
     hero:
-      '/images/feed/_M2A9658-Editar-Editar.jpg',
+      '/images/feed/_M2A9658-Editar-Editar.webp',
 
     fieldImage:
-      '/images/feed/_M2A9689.jpg',
+      '/images/feed/_M2A9689.webp',
 
     gallery: [
-      '/images/feed/_M2A9708.jpg',
-      '/images/feed/_M2A9685.jpg',
-      '/images/feed/_M2A9677-Editar.jpg',
-      '/images/feed/_M2A9689.jpg',
-      '/images/feed/_M2A9647.jpg',
-      '/images/feed/_M2A9696.jpg',
-      '/images/feed/_M2A9680.jpg'
+      '/images/feed/_M2A9708.webp',
+      '/images/feed/_M2A9685.webp',
+      '/images/feed/_M2A9677-Editar.webp',
+      '/images/feed/_M2A9689.webp',
+      '/images/feed/_M2A9647.webp',
+      '/images/feed/_M2A9696.webp',
+      '/images/feed/_M2A9680.webp'
     ],
 
     nextProject: 'irl',
@@ -581,26 +581,26 @@ export const projects: Project[] = [
       'IRL trabalha a posição simultânea de observador e observado. A câmera acompanha um personagem pela cidade enquanto sua atenção permanece capturada pela tela.',
 
     hero:
-      '/images/irl/foto10.jpg',
+      '/images/irl/foto10.webp',
 
     fieldImage:
-      '/images/irl/foto3.jpg',
+      '/images/irl/foto3.webp',
 
     /*
     foto10 é hero e não se repete.
     */
 
     gallery: [
-      '/images/irl/foto11.jpg',
-      '/images/irl/foto14.jpg',
-      '/images/irl/foto15.jpg',
-      '/images/irl/foto17.jpg',
-      '/images/irl/foto18.jpg',
-      '/images/irl/foto19.jpg',
-      '/images/irl/foto3.jpg',
-      '/images/irl/foto4.jpg',
-      '/images/irl/foto5.jpg',
-      '/images/irl/foto9.jpg'
+      '/images/irl/foto11.webp',
+      '/images/irl/foto14.webp',
+      '/images/irl/foto15.webp',
+      '/images/irl/foto17.webp',
+      '/images/irl/foto18.webp',
+      '/images/irl/foto19.webp',
+      '/images/irl/foto3.webp',
+      '/images/irl/foto4.webp',
+      '/images/irl/foto5.webp',
+      '/images/irl/foto9.webp'
     ],
 
     nextProject:
@@ -711,25 +711,25 @@ export const projects: Project[] = [
     description: '',
 
     hero:
-      '/images/palato/foto-1.jpg',
+      '/images/palato/foto-1.webp',
 
     fieldImage:
-      '/images/palato/foto-11.jpg',
+      '/images/palato/foto-11.webp',
 
     gallery: [
-      '/images/palato/foto-9805.jpg',
-      '/images/palato/foto-1-4.jpg',
-      '/images/palato/foto-2.jpg',
-      '/images/palato/foto-1-6.jpg',
-      '/images/palato/foto-4.jpg',
-      '/images/palato/foto-5.jpg',
-      '/images/palato/foto-3.jpg',
-      '/images/palato/foto-8.jpg',
-      '/images/palato/foto-9.jpg',
-      '/images/palato/foto-7.jpg',
-      '/images/palato/foto-6.jpg',
-      '/images/palato/foto-11.jpg',
-      '/images/palato/foto-10.jpg'
+      '/images/palato/foto-9805.webp',
+      '/images/palato/foto-1-4.webp',
+      '/images/palato/foto-2.webp',
+      '/images/palato/foto-1-6.webp',
+      '/images/palato/foto-4.webp',
+      '/images/palato/foto-5.webp',
+      '/images/palato/foto-3.webp',
+      '/images/palato/foto-8.webp',
+      '/images/palato/foto-9.webp',
+      '/images/palato/foto-7.webp',
+      '/images/palato/foto-6.webp',
+      '/images/palato/foto-11.webp',
+      '/images/palato/foto-10.webp'
     ],
 
     credits: [
@@ -815,21 +815,21 @@ export const projects: Project[] = [
     description: '',
 
     hero:
-      '/images/corpo-simbolico/foto-4.jpg',
+      '/images/corpo-simbolico/foto-4.webp',
 
     fieldImage:
-      '/images/corpo-simbolico/foto-10.jpg',
+      '/images/corpo-simbolico/foto-10.webp',
 
     gallery: [
-      '/images/corpo-simbolico/foto-3.jpg',
-      '/images/corpo-simbolico/foto-1.jpg',
-      '/images/corpo-simbolico/foto-6.jpg',
-      '/images/corpo-simbolico/foto-9.jpg',
-      '/images/corpo-simbolico/foto-5.jpg',
-      '/images/corpo-simbolico/foto-2.jpg',
-      '/images/corpo-simbolico/foto-7.jpg',
-      '/images/corpo-simbolico/foto-8.jpg',
-      '/images/corpo-simbolico/foto-10.jpg'
+      '/images/corpo-simbolico/foto-3.webp',
+      '/images/corpo-simbolico/foto-1.webp',
+      '/images/corpo-simbolico/foto-6.webp',
+      '/images/corpo-simbolico/foto-9.webp',
+      '/images/corpo-simbolico/foto-5.webp',
+      '/images/corpo-simbolico/foto-2.webp',
+      '/images/corpo-simbolico/foto-7.webp',
+      '/images/corpo-simbolico/foto-8.webp',
+      '/images/corpo-simbolico/foto-10.webp'
     ],
 
     credits: [
@@ -901,21 +901,21 @@ export const projects: Project[] = [
     description: '',
 
     hero:
-      '/images/untitled-craft/foto-9711.jpg',
+      '/images/untitled-craft/foto-9711.webp',
 
     fieldImage:
-      '/images/untitled-craft/foto-3.jpg',
+      '/images/untitled-craft/foto-3.webp',
 
     gallery: [
-      '/images/untitled-craft/foto-3.jpg',
-      '/images/untitled-craft/foto-4.jpg',
-      '/images/untitled-craft/foto-1.jpg',
-      '/images/untitled-craft/foto-2.jpg',
-      '/images/untitled-craft/foto-5.jpg',
-      '/images/untitled-craft/foto-8.jpg',
-      '/images/untitled-craft/foto-6.jpg',
-      '/images/untitled-craft/foto-7.jpg',
-      '/images/untitled-craft/foto-9716.jpg'
+      '/images/untitled-craft/foto-3.webp',
+      '/images/untitled-craft/foto-4.webp',
+      '/images/untitled-craft/foto-1.webp',
+      '/images/untitled-craft/foto-2.webp',
+      '/images/untitled-craft/foto-5.webp',
+      '/images/untitled-craft/foto-8.webp',
+      '/images/untitled-craft/foto-6.webp',
+      '/images/untitled-craft/foto-7.webp',
+      '/images/untitled-craft/foto-9716.webp'
     ],
 
     credits: [
@@ -1001,25 +1001,25 @@ export const projects: Project[] = [
     description: '',
 
     hero:
-      '/images/sem-titulo/foto-12.jpg',
+      '/images/sem-titulo/foto-12.webp',
 
     fieldImage:
-      '/images/sem-titulo/foto-4.jpg',
+      '/images/sem-titulo/foto-4.webp',
 
     gallery: [
-      '/images/sem-titulo/foto-4.jpg',
-      '/images/sem-titulo/foto-1.jpg',
-      '/images/sem-titulo/foto-2.jpg',
-      '/images/sem-titulo/foto-3.jpg',
-      '/images/sem-titulo/foto-1-2.jpg',
-      '/images/sem-titulo/foto-5.jpg',
-      '/images/sem-titulo/foto-6.jpg',
-      '/images/sem-titulo/foto-7.jpg',
-      '/images/sem-titulo/foto-8.jpg',
-      '/images/sem-titulo/foto-9.jpg',
-      '/images/sem-titulo/foto-10.jpg',
-      '/images/sem-titulo/foto-11.jpg',
-      '/images/sem-titulo/foto-13.jpg'
+      '/images/sem-titulo/foto-4.webp',
+      '/images/sem-titulo/foto-1.webp',
+      '/images/sem-titulo/foto-2.webp',
+      '/images/sem-titulo/foto-3.webp',
+      '/images/sem-titulo/foto-1-2.webp',
+      '/images/sem-titulo/foto-5.webp',
+      '/images/sem-titulo/foto-6.webp',
+      '/images/sem-titulo/foto-7.webp',
+      '/images/sem-titulo/foto-8.webp',
+      '/images/sem-titulo/foto-9.webp',
+      '/images/sem-titulo/foto-10.webp',
+      '/images/sem-titulo/foto-11.webp',
+      '/images/sem-titulo/foto-13.webp'
     ],
 
     credits: [
@@ -1095,21 +1095,21 @@ export const projects: Project[] = [
       'Fotografias promocionais para Sem Doc, de Viken.',
 
     hero:
-      '/images/sem-doc/foto1.jpg',
+      '/images/sem-doc/foto1.webp',
 
     fieldImage:
-      '/images/sem-doc/foto3.jpg',
+      '/images/sem-doc/foto3.webp',
 
     gallery: [
-      '/images/sem-doc/foto1.jpg',
-      '/images/sem-doc/foto10.jpg',
-      '/images/sem-doc/foto2.jpg',
-      '/images/sem-doc/foto3.jpg',
-      '/images/sem-doc/foto4.jpg',
-      '/images/sem-doc/foto5.jpg',
-      '/images/sem-doc/foto6.jpg',
-      '/images/sem-doc/foto7.jpg',
-      '/images/sem-doc/foto9.jpg'
+      '/images/sem-doc/foto1.webp',
+      '/images/sem-doc/foto10.webp',
+      '/images/sem-doc/foto2.webp',
+      '/images/sem-doc/foto3.webp',
+      '/images/sem-doc/foto4.webp',
+      '/images/sem-doc/foto5.webp',
+      '/images/sem-doc/foto6.webp',
+      '/images/sem-doc/foto7.webp',
+      '/images/sem-doc/foto9.webp'
     ],
 
     credits: [
@@ -1184,30 +1184,30 @@ export const projects: Project[] = [
     description: '',
 
     hero:
-      '/images/pode-se-divertir/foto-21.jpg',
+      '/images/pode-se-divertir/foto-21.webp',
 
     fieldImage:
-      '/images/pode-se-divertir/foto-6.jpg',
+      '/images/pode-se-divertir/foto-6.webp',
 
     gallery: [
-      '/images/pode-se-divertir/foto-27.jpg',
-      '/images/pode-se-divertir/foto-1.jpg',
-      '/images/pode-se-divertir/foto-6.jpg',
-      '/images/pode-se-divertir/foto-7.jpg',
-      '/images/pode-se-divertir/foto-2.jpg',
-      '/images/pode-se-divertir/foto-4.jpg',
-      '/images/pode-se-divertir/foto-9.jpg',
-      '/images/pode-se-divertir/foto-10.jpg',
-      '/images/pode-se-divertir/foto-11.jpg',
-      '/images/pode-se-divertir/foto-12.jpg',
-      '/images/pode-se-divertir/foto-13.jpg',
-      '/images/pode-se-divertir/foto-14.jpg',
-      '/images/pode-se-divertir/foto-15.jpg',
-      '/images/pode-se-divertir/foto-16.jpg',
-      '/images/pode-se-divertir/foto-19.jpg',
-      '/images/pode-se-divertir/foto-20.jpg',
-      '/images/pode-se-divertir/foto-22.jpg',
-      '/images/pode-se-divertir/foto-24.jpg'
+      '/images/pode-se-divertir/foto-27.webp',
+      '/images/pode-se-divertir/foto-1.webp',
+      '/images/pode-se-divertir/foto-6.webp',
+      '/images/pode-se-divertir/foto-7.webp',
+      '/images/pode-se-divertir/foto-2.webp',
+      '/images/pode-se-divertir/foto-4.webp',
+      '/images/pode-se-divertir/foto-9.webp',
+      '/images/pode-se-divertir/foto-10.webp',
+      '/images/pode-se-divertir/foto-11.webp',
+      '/images/pode-se-divertir/foto-12.webp',
+      '/images/pode-se-divertir/foto-13.webp',
+      '/images/pode-se-divertir/foto-14.webp',
+      '/images/pode-se-divertir/foto-15.webp',
+      '/images/pode-se-divertir/foto-16.webp',
+      '/images/pode-se-divertir/foto-19.webp',
+      '/images/pode-se-divertir/foto-20.webp',
+      '/images/pode-se-divertir/foto-22.webp',
+      '/images/pode-se-divertir/foto-24.webp'
     ],
 
     credits: [
@@ -1286,10 +1286,10 @@ export const projects: Project[] = [
       'Fotografias para Memórias de Marte, do artista Stef.',
 
     hero:
-      '/images/steff/foto-20.jpg',
+      '/images/steff/foto-20.webp',
 
     fieldImage:
-      '/images/steff/foto-20.jpg',
+      '/images/steff/foto-20.webp',
 
     /*
     foto-20 é hero.
@@ -1297,30 +1297,30 @@ export const projects: Project[] = [
     */
 
     gallery: [
-      '/images/steff/foto-1.jpg',
-      '/images/steff/foto-2.jpg',
-      '/images/steff/foto-3.jpg',
+      '/images/steff/foto-1.webp',
+      '/images/steff/foto-2.webp',
+      '/images/steff/foto-3.webp',
 
-      '/images/steff/foto-5.jpg',
-      '/images/steff/foto-6.jpg',
-      '/images/steff/foto-7.jpg',
-      '/images/steff/foto-8.jpg',
+      '/images/steff/foto-5.webp',
+      '/images/steff/foto-6.webp',
+      '/images/steff/foto-7.webp',
+      '/images/steff/foto-8.webp',
 
-      '/images/steff/foto-10.jpg',
-      '/images/steff/foto-11.jpg',
-      '/images/steff/foto-12.jpg',
-      '/images/steff/foto-13.jpg',
-      '/images/steff/foto-14.jpg',
-      '/images/steff/foto-15.jpg',
-      '/images/steff/foto-16.jpg',
-      '/images/steff/foto-17.jpg',
-      '/images/steff/foto-18.jpg',
-      '/images/steff/foto-19.jpg',
+      '/images/steff/foto-10.webp',
+      '/images/steff/foto-11.webp',
+      '/images/steff/foto-12.webp',
+      '/images/steff/foto-13.webp',
+      '/images/steff/foto-14.webp',
+      '/images/steff/foto-15.webp',
+      '/images/steff/foto-16.webp',
+      '/images/steff/foto-17.webp',
+      '/images/steff/foto-18.webp',
+      '/images/steff/foto-19.webp',
 
-      '/images/steff/foto-21.jpg',
-      '/images/steff/foto-22.jpg',
-      '/images/steff/foto-23.jpg',
-      '/images/steff/foto-24.jpg'
+      '/images/steff/foto-21.webp',
+      '/images/steff/foto-22.webp',
+      '/images/steff/foto-23.webp',
+      '/images/steff/foto-24.webp'
     ],
 
     credits: [
@@ -1412,10 +1412,10 @@ export const projects: Project[] = [
       'Fotografias para Nunca Mais do Mesmo, projeto de Ths com Stef.',
 
     hero:
-      '/images/ths & stef/foto-11.jpg',
+      '/images/ths & stef/foto-11.webp',
 
     fieldImage:
-      '/images/ths & stef/foto-11.jpg',
+      '/images/ths & stef/foto-11.webp',
 
     /*
     foto-11 é hero.
@@ -1423,24 +1423,24 @@ export const projects: Project[] = [
     */
 
     gallery: [
-      '/images/ths & stef/foto-1.jpg',
-      '/images/ths & stef/foto-2.jpg',
-      '/images/ths & stef/foto-3.jpg',
-      '/images/ths & stef/foto-4.jpg',
-      '/images/ths & stef/foto-5.jpg',
-      '/images/ths & stef/foto-6.jpg',
-      '/images/ths & stef/foto-7.jpg',
-      '/images/ths & stef/foto-8.jpg',
-      '/images/ths & stef/foto-9.jpg',
-      '/images/ths & stef/foto-10.jpg',
+      '/images/ths & stef/foto-1.webp',
+      '/images/ths & stef/foto-2.webp',
+      '/images/ths & stef/foto-3.webp',
+      '/images/ths & stef/foto-4.webp',
+      '/images/ths & stef/foto-5.webp',
+      '/images/ths & stef/foto-6.webp',
+      '/images/ths & stef/foto-7.webp',
+      '/images/ths & stef/foto-8.webp',
+      '/images/ths & stef/foto-9.webp',
+      '/images/ths & stef/foto-10.webp',
 
-      '/images/ths & stef/foto-12.jpg',
-      '/images/ths & stef/foto-13.jpg',
+      '/images/ths & stef/foto-12.webp',
+      '/images/ths & stef/foto-13.webp',
 
-      '/images/ths & stef/foto-15.jpg',
-      '/images/ths & stef/foto-16.jpg',
-      '/images/ths & stef/foto-17.jpg',
-      '/images/ths & stef/foto-18.jpg'
+      '/images/ths & stef/foto-15.webp',
+      '/images/ths & stef/foto-16.webp',
+      '/images/ths & stef/foto-17.webp',
+      '/images/ths & stef/foto-18.webp'
     ],
 
     credits: [
@@ -1532,7 +1532,7 @@ export const projects: Project[] = [
       '/images/external/kweller-spotify.webp',
 
     fieldImage:
-      '/images/kweller/foto kira.jpeg',
+      '/images/kweller/foto kira.webp',
 
     gallery: [
       '/images/external/kweller-spotify.webp'
@@ -1630,10 +1630,10 @@ export const projects: Project[] = [
       'Editorial desenvolvido para o projeto de conclusão de Gika Corbane, articulando cultura digital, ciberespaço e referências de Serial Experiments Lain.',
 
     hero:
-      '/images/sentinel/IMG_5018.JPG',
+      '/images/sentinel/IMG_5018.webp',
 
     fieldImage:
-      '/images/sentinel/IMG_5019 limiar.jpg',
+      '/images/sentinel/IMG_5019 limiar.webp',
 
     /*
     IMG_5018 é hero.
@@ -1641,13 +1641,13 @@ export const projects: Project[] = [
     */
 
     gallery: [
-      '/images/sentinel/IMG_5019 limiar.jpg',
+      '/images/sentinel/IMG_5019 limiar.webp',
 
-      '/images/sentinel/IMG_5281.JPG',
+      '/images/sentinel/IMG_5281.webp',
 
       '/images/sentinel/IMG_5371.JPG',
 
-      '/images/sentinel/IMG_5472.JPG'
+      '/images/sentinel/IMG_5472.webp'
     ],
 
     credits: [
@@ -1740,10 +1740,10 @@ export const projects: Project[] = [
       'Retrato e imagem de artista.',
 
     hero:
-      '/images/smoke/foto10.jpg',
+      '/images/smoke/foto10.webp',
 
     fieldImage:
-      '/images/smoke/foto7.jpg',
+      '/images/smoke/foto7.webp',
 
     /*
     foto10 é hero.
@@ -1751,21 +1751,21 @@ export const projects: Project[] = [
     */
 
     gallery: [
-      '/images/smoke/foto2.jpg',
-      '/images/smoke/foto8.jpg',
-      '/images/smoke/foto12.jpg',
-      '/images/smoke/foto11.jpg',
-      '/images/smoke/foto5.jpg',
-      '/images/smoke/foto15.jpg',
-      '/images/smoke/foto13.jpg',
-      '/images/smoke/foto16.jpg',
-      '/images/smoke/foto17.jpg',
-      '/images/smoke/foto21.jpg',
-      '/images/smoke/foto20.jpg',
-      '/images/smoke/foto23.jpg',
-      '/images/smoke/foto24.jpg',
-      '/images/smoke/foto25.jpg',
-      '/images/smoke/foto7.jpg'
+      '/images/smoke/foto2.webp',
+      '/images/smoke/foto8.webp',
+      '/images/smoke/foto12.webp',
+      '/images/smoke/foto11.webp',
+      '/images/smoke/foto5.webp',
+      '/images/smoke/foto15.webp',
+      '/images/smoke/foto13.webp',
+      '/images/smoke/foto16.webp',
+      '/images/smoke/foto17.webp',
+      '/images/smoke/foto21.webp',
+      '/images/smoke/foto20.webp',
+      '/images/smoke/foto23.webp',
+      '/images/smoke/foto24.webp',
+      '/images/smoke/foto25.webp',
+      '/images/smoke/foto7.webp'
     ],
 
     credits: [
@@ -1843,10 +1843,10 @@ export const projects: Project[] = [
       'Cobertura de backstage do desfile da Radio Club, realizado no Fórum da Faculdade Santa Marcelina em 2022.',
 
     hero:
-      '/images/radio_club/radio16.jpg',
+      '/images/radio_club/radio16.webp',
 
     fieldImage:
-      '/images/radio_club/radio16.jpg',
+      '/images/radio_club/radio16.webp',
 
     /*
     radio16 é hero.
@@ -1854,17 +1854,17 @@ export const projects: Project[] = [
     */
 
     gallery: [
-      '/images/radio_club/radio19.jpg',
-      '/images/radio_club/radio20.jpg',
-      '/images/radio_club/radio22.jpg',
-      '/images/radio_club/radio24.jpg',
-      '/images/radio_club/radio15.jpg',
-      '/images/radio_club/radio3_r.jpg',
-      '/images/radio_club/radio4.jpg',
-      '/images/radio_club/radio5.jpg',
-      '/images/radio_club/radio8.jpg',
-      '/images/radio_club/radio13.jpg',
-      '/images/radio_club/radio11.jpg'
+      '/images/radio_club/radio19.webp',
+      '/images/radio_club/radio20.webp',
+      '/images/radio_club/radio22.webp',
+      '/images/radio_club/radio24.webp',
+      '/images/radio_club/radio15.webp',
+      '/images/radio_club/radio3_r.webp',
+      '/images/radio_club/radio4.webp',
+      '/images/radio_club/radio5.webp',
+      '/images/radio_club/radio8.webp',
+      '/images/radio_club/radio13.webp',
+      '/images/radio_club/radio11.webp'
     ],
 
     nextProject:
@@ -1955,63 +1955,63 @@ export const projects: Project[] = [
     randomHero: true,
 
     gallery: [
-      '/images/galeria-pb/foto-1.jpg',
-      '/images/galeria-pb/foto-2.jpg',
-      '/images/galeria-pb/foto-3.jpg',
-      '/images/galeria-pb/foto-4.jpg',
-      '/images/galeria-pb/foto-5.jpg',
-      '/images/galeria-pb/foto-6.jpg',
-      '/images/galeria-pb/foto-7.jpg',
-      '/images/galeria-pb/foto-8.jpg',
-      '/images/galeria-pb/foto-9.jpg',
-      '/images/galeria-pb/foto-10.jpg',
+      '/images/galeria-pb/foto-1.webp',
+      '/images/galeria-pb/foto-2.webp',
+      '/images/galeria-pb/foto-3.webp',
+      '/images/galeria-pb/foto-4.webp',
+      '/images/galeria-pb/foto-5.webp',
+      '/images/galeria-pb/foto-6.webp',
+      '/images/galeria-pb/foto-7.webp',
+      '/images/galeria-pb/foto-8.webp',
+      '/images/galeria-pb/foto-9.webp',
+      '/images/galeria-pb/foto-10.webp',
 
-      '/images/galeria-pb/foto-11.jpg',
-      '/images/galeria-pb/foto-12.jpg',
-      '/images/galeria-pb/foto-13.jpg',
-      '/images/galeria-pb/foto-14.jpg',
-      '/images/galeria-pb/foto-15.jpg',
-      '/images/galeria-pb/foto-16.jpg',
-      '/images/galeria-pb/foto-17.jpg',
-      '/images/galeria-pb/foto-18.jpg',
-      '/images/galeria-pb/foto-19.jpg',
-      '/images/galeria-pb/foto-20.jpg',
+      '/images/galeria-pb/foto-11.webp',
+      '/images/galeria-pb/foto-12.webp',
+      '/images/galeria-pb/foto-13.webp',
+      '/images/galeria-pb/foto-14.webp',
+      '/images/galeria-pb/foto-15.webp',
+      '/images/galeria-pb/foto-16.webp',
+      '/images/galeria-pb/foto-17.webp',
+      '/images/galeria-pb/foto-18.webp',
+      '/images/galeria-pb/foto-19.webp',
+      '/images/galeria-pb/foto-20.webp',
 
-      '/images/galeria-pb/foto-21.jpg',
-      '/images/galeria-pb/foto-22.jpg',
-      '/images/galeria-pb/foto-23.jpg',
-      '/images/galeria-pb/foto-24.jpg',
-      '/images/galeria-pb/foto-25.jpg',
-      '/images/galeria-pb/foto-26.jpg',
-      '/images/galeria-pb/foto-27.jpg',
-      '/images/galeria-pb/foto-28.jpg',
-      '/images/galeria-pb/foto-29.jpg',
-      '/images/galeria-pb/foto-30.jpg',
+      '/images/galeria-pb/foto-21.webp',
+      '/images/galeria-pb/foto-22.webp',
+      '/images/galeria-pb/foto-23.webp',
+      '/images/galeria-pb/foto-24.webp',
+      '/images/galeria-pb/foto-25.webp',
+      '/images/galeria-pb/foto-26.webp',
+      '/images/galeria-pb/foto-27.webp',
+      '/images/galeria-pb/foto-28.webp',
+      '/images/galeria-pb/foto-29.webp',
+      '/images/galeria-pb/foto-30.webp',
 
-      '/images/galeria-pb/foto-31.jpg',
-      '/images/galeria-pb/foto-32.jpg',
-      '/images/galeria-pb/foto-33.jpg',
-      '/images/galeria-pb/foto-34.jpg',
-      '/images/galeria-pb/foto-35.jpg',
-      '/images/galeria-pb/foto-36.jpg',
-      '/images/galeria-pb/foto-37.jpg',
-      '/images/galeria-pb/foto-38.jpg',
-      '/images/galeria-pb/foto-39.jpg',
-      '/images/galeria-pb/foto-40.jpg',
+      '/images/galeria-pb/foto-31.webp',
+      '/images/galeria-pb/foto-32.webp',
+      '/images/galeria-pb/foto-33.webp',
+      '/images/galeria-pb/foto-34.webp',
+      '/images/galeria-pb/foto-35.webp',
+      '/images/galeria-pb/foto-36.webp',
+      '/images/galeria-pb/foto-37.webp',
+      '/images/galeria-pb/foto-38.webp',
+      '/images/galeria-pb/foto-39.webp',
+      '/images/galeria-pb/foto-40.webp',
 
-      '/images/galeria-pb/foto-41.jpg',
-      '/images/galeria-pb/foto-42.jpg',
-      '/images/galeria-pb/foto-43.jpg',
-      '/images/galeria-pb/foto-44.jpg',
-      '/images/galeria-pb/foto-45.jpg',
-      '/images/galeria-pb/foto-46.jpg',
-      '/images/galeria-pb/foto-47.jpg',
-      '/images/galeria-pb/foto-48.jpg',
-      '/images/galeria-pb/foto-49.jpg',
-      '/images/galeria-pb/foto-50.jpg',
+      '/images/galeria-pb/foto-41.webp',
+      '/images/galeria-pb/foto-42.webp',
+      '/images/galeria-pb/foto-43.webp',
+      '/images/galeria-pb/foto-44.webp',
+      '/images/galeria-pb/foto-45.webp',
+      '/images/galeria-pb/foto-46.webp',
+      '/images/galeria-pb/foto-47.webp',
+      '/images/galeria-pb/foto-48.webp',
+      '/images/galeria-pb/foto-49.webp',
+      '/images/galeria-pb/foto-50.webp',
 
-      '/images/galeria-pb/foto-51.jpg',
-      '/images/galeria-pb/foto-52.jpg'
+      '/images/galeria-pb/foto-51.webp',
+      '/images/galeria-pb/foto-52.webp'
     ],
 
     credits: [
@@ -2074,17 +2074,17 @@ export const projects: Project[] = [
     description: '',
 
     hero:
-      '/images/cristal/foto1.jpg',
+      '/images/cristal/foto1.webp',
 
     fieldImage:
-      '/images/cristal/foto2-2.jpg',
+      '/images/cristal/foto2-2.webp',
 
     gallery: [
-      '/images/cristal/foto2-2.jpg',
-      '/images/cristal/foto3.jpg',
-      '/images/cristal/foto5.jpg',
-      '/images/cristal/foto4.jpg',
-      '/images/cristal/foto8.jpg'
+      '/images/cristal/foto2-2.webp',
+      '/images/cristal/foto3.webp',
+      '/images/cristal/foto5.webp',
+      '/images/cristal/foto4.webp',
+      '/images/cristal/foto8.webp'
     ],
 
     credits: [

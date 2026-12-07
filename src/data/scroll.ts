@@ -233,7 +233,7 @@ O desenvolvimento de Scroll aconteceu de forma acumulativa. Moodboards, modelage
           'image',
 
         src:
-          '/images/scroll/processo/estudo-pre-banca.png',
+          '/images/scroll/processo/estudo-pre-banca.webp',
 
         alt:
           'Estudo inicial de Scroll'
@@ -244,7 +244,7 @@ O desenvolvimento de Scroll aconteceu de forma acumulativa. Moodboards, modelage
           'image',
 
         src:
-          '/images/scroll/processo/moodboard-nomofobia.png',
+          '/images/scroll/processo/moodboard-nomofobia.webp',
 
         alt:
           'Moodboard de Nomofobia'
@@ -255,7 +255,7 @@ O desenvolvimento de Scroll aconteceu de forma acumulativa. Moodboards, modelage
           'image',
 
         src:
-          '/images/scroll/processo/processo-set.png',
+          '/images/scroll/processo/processo-set.webp',
 
         alt:
           'Registros de processo e bastidores'
@@ -266,7 +266,7 @@ O desenvolvimento de Scroll aconteceu de forma acumulativa. Moodboards, modelage
           'image',
 
         src:
-          '/images/scroll/processo/moodboard-plt.png',
+          '/images/scroll/processo/moodboard-plt.webp',
 
         alt:
           'Moodboard de PLT'
@@ -277,7 +277,7 @@ O desenvolvimento de Scroll aconteceu de forma acumulativa. Moodboards, modelage
           'image',
 
         src:
-          '/images/scroll/processo/diagramacao-inicial.png',
+          '/images/scroll/processo/diagramacao-inicial.webp',
 
         alt:
           'Teste inicial de diagramação da monografia'
@@ -288,7 +288,7 @@ O desenvolvimento de Scroll aconteceu de forma acumulativa. Moodboards, modelage
           'image',
 
         src:
-          '/images/scroll/objetos/acessorios-bolsa-board.png',
+          '/images/scroll/objetos/acessorios-bolsa-board.webp',
 
         alt:
           'Desenvolvimento de acessórios e bolsa'
@@ -299,7 +299,7 @@ O desenvolvimento de Scroll aconteceu de forma acumulativa. Moodboards, modelage
           'image',
 
         src:
-          '/images/scroll/objetos/bolsas-finais.png',
+          '/images/scroll/objetos/bolsas-finais.webp',
 
         alt:
           'Bolsas desenvolvidas durante Scroll'
@@ -310,7 +310,7 @@ O desenvolvimento de Scroll aconteceu de forma acumulativa. Moodboards, modelage
           'image',
 
         src:
-          '/images/scroll/processo/lookbook-1.png',
+          '/images/scroll/processo/lookbook-1.webp',
 
         alt:
           'Estudo de looks e variações de modelagem'
@@ -321,7 +321,7 @@ O desenvolvimento de Scroll aconteceu de forma acumulativa. Moodboards, modelage
           'image',
 
         src:
-          '/images/scroll/processo/lookbook-2.png',
+          '/images/scroll/processo/lookbook-2.webp',
 
         alt:
           'Estudo de looks, proporções e acessórios'
@@ -332,7 +332,7 @@ O desenvolvimento de Scroll aconteceu de forma acumulativa. Moodboards, modelage
           'image',
 
         src:
-          '/images/scroll/processo/moodboard-nomofobia-cena3.png',
+          '/images/scroll/processo/moodboard-nomofobia-cena3.webp',
 
         alt:
           'Referências visuais e ilustração para Nomofobia'
@@ -343,7 +343,7 @@ O desenvolvimento de Scroll aconteceu de forma acumulativa. Moodboards, modelage
           'image',
 
         src:
-          '/images/scroll/processo/diagramacao-scroll-referencias.png',
+          '/images/scroll/processo/diagramacao-scroll-referencias.webp',
 
         alt:
           'Referências de diagramação e interface para Scroll'
@@ -435,7 +435,7 @@ Os quatro editoriais coexistem dentro desse sistema e utilizam a publicação co
 
         {
           src:
-            '/images/scroll/mockups/revista-fechada.jpeg',
+            '/images/scroll/mockups/revista-fechada.webp',
 
           alt:
             'Revista Scroll fechada vista de cima',
@@ -463,7 +463,7 @@ Os quatro editoriais coexistem dentro desse sistema e utilizam a publicação co
           'image',
 
         src:
-          '/images/scroll/processo/tipografia-scroll.png',
+          '/images/scroll/processo/tipografia-scroll.webp',
 
         alt:
           'Estudo de formato e tipografia da revista Scroll'
@@ -474,7 +474,7 @@ Os quatro editoriais coexistem dentro desse sistema e utilizam a publicação co
           'image',
 
         src:
-          '/images/scroll/publicacao/capa-scroll.jpg',
+          '/images/scroll/publicacao/capa-scroll.webp',
 
         alt:
           'Capa da revista Scroll'
@@ -485,7 +485,7 @@ Os quatro editoriais coexistem dentro desse sistema e utilizam a publicação co
           'image',
 
         src:
-          '/images/scroll/publicacao/carta-editor.jpg',
+          '/images/scroll/publicacao/carta-editor.webp',
 
         alt:
           'Carta do editor da revista Scroll'
@@ -496,7 +496,7 @@ Os quatro editoriais coexistem dentro desse sistema e utilizam a publicação co
           'image',
 
         src:
-          '/images/scroll/publicacao/nomofobia-abertura.jpg',
+          '/images/scroll/publicacao/nomofobia-abertura.webp',
 
         alt:
           'Abertura do editorial Nomofobia na revista Scroll'
@@ -507,7 +507,7 @@ Os quatro editoriais coexistem dentro desse sistema e utilizam a publicação co
           'image',
 
         src:
-          '/images/scroll/publicacao/nomofobia-dual.jpg',
+          '/images/scroll/publicacao/nomofobia-dual.webp',
 
         alt:
           'Páginas do editorial Nomofobia'
@@ -518,7 +518,7 @@ Os quatro editoriais coexistem dentro desse sistema e utilizam a publicação co
           'image',
 
         src:
-          '/images/scroll/publicacao/story-nomofobia.jpg',
+          '/images/scroll/publicacao/story-nomofobia.webp',
 
         alt:
           'Página de Nomofobia inspirada em linguagem de story'
@@ -552,7 +552,7 @@ Os quatro editoriais coexistem dentro desse sistema e utilizam a publicação co
           'image',
 
         src:
-          '/images/scroll/publicacao/feed-patrocinado.jpg',
+          '/images/scroll/publicacao/feed-patrocinado.webp',
 
         alt:
           'Página do editorial Feed construída como conteúdo patrocinado'
@@ -563,7 +563,7 @@ Os quatro editoriais coexistem dentro desse sistema e utilizam a publicação co
           'image',
 
         src:
-          '/images/scroll/publicacao/irl-abertura.jpg',
+          '/images/scroll/publicacao/irl-abertura.webp',
 
         alt:
           'Abertura do editorial IRL na revista Scroll'

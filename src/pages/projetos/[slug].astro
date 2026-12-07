@@ -1,4 +1,5 @@
 ---
+import { imageSize } from '../../data/imageSize';
 import Seo from '../../components/Seo.astro';
 import { projects, seoDescription } from '../../data/projects';
 import { scrollContent } from '../../data/scroll';
@@ -3451,6 +3452,7 @@ const randomGalleryData =
                             src={
                               editorial.project.hero
                             }
+                {...imageSize(editorial.project.hero)}
                             alt={
                               editorial.title
                             }
@@ -3559,6 +3561,7 @@ const randomGalleryData =
 
                             <img
                               src={item.src}
+                {...imageSize(item.src)}
                               alt={item.alt}
                               loading="lazy"
                             />
@@ -3672,6 +3675,7 @@ const randomGalleryData =
 
                           <img
                             src={item.src}
+                {...imageSize(item.src)}
                             alt={item.alt}
                             loading="lazy"
                           />
@@ -3726,6 +3730,7 @@ const randomGalleryData =
 
                               <img
                                 src={item.src}
+                {...imageSize(item.src)}
                                 alt={item.alt}
                                 loading="lazy"
                               />
@@ -3899,6 +3904,7 @@ const randomGalleryData =
                     src={
                       project.hero
                     }
+                {...imageSize(project.hero)}
                     alt={
                       project.title
                     }
@@ -4006,6 +4012,7 @@ const randomGalleryData =
                             src={
                               image
                             }
+                {...imageSize(image)}
 
                             alt={
                               `${project.title} — imagem ${index + 1}`
@@ -4221,6 +4228,7 @@ const randomGalleryData =
                     src={
                       normalHero
                     }
+                {...imageSize(normalHero)}
 
                     alt={
                       project.title
@@ -4350,6 +4358,7 @@ const randomGalleryData =
                           src={
                             image
                           }
+                {...imageSize(image)}
 
                           alt={
                             `${project.title} — imagem ${index + 1}`

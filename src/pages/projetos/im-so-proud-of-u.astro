@@ -1,4 +1,5 @@
 ---
+import { imageSize } from '../../data/imageSize';
 import Seo from '../../components/Seo.astro';
 import { projects, seoDescription } from '../../data/projects';
 
@@ -1026,6 +1027,7 @@ const visualizerId =
               <img
                 class="media-image"
                 src={finalCover}
+                {...imageSize(finalCover)}
                 alt="I’M SO PROUD OF U — capa final"
               />
 
@@ -1063,6 +1065,7 @@ const visualizerId =
               <img
                 class="media-image"
                 src={fotoKira}
+                {...imageSize(fotoKira)}
                 alt="Kweller — fotografia"
                 loading="lazy"
               />
@@ -1109,6 +1112,7 @@ const visualizerId =
                     <img
                       class="media-image"
                       src={backstage1}
+                {...imageSize(backstage1)}
                       alt="Kweller — backstage 1"
                       loading="lazy"
                     />
@@ -1139,6 +1143,7 @@ const visualizerId =
                     <img
                       class="media-image"
                       src={backstage2}
+                {...imageSize(backstage2)}
                       alt="Kweller — backstage 2"
                       loading="lazy"
                     />
@@ -1194,6 +1199,7 @@ const visualizerId =
                     <img
                       class="media-image"
                       src={rejectedCover}
+                {...imageSize(rejectedCover)}
                       alt="Kweller — estudo de capa"
                       loading="lazy"
                     />
@@ -1228,6 +1234,7 @@ const visualizerId =
                     <img
                       class="media-image"
                       src={finalCover}
+                {...imageSize(finalCover)}
                       alt="I’M SO PROUD OF U — capa final"
                       loading="lazy"
                     />

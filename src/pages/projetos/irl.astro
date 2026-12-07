@@ -1,4 +1,5 @@
 ---
+import { imageSize } from '../../data/imageSize';
 import Seo from '../../components/Seo.astro';
 import { projects, seoDescription } from '../../data/projects';
 
@@ -994,6 +995,7 @@ const layouts = [
               <img
                 class="hero-image"
                 src={hero}
+                {...imageSize(hero)}
                 alt="IRL — personagem observado à distância"
               />
 
@@ -1065,6 +1067,7 @@ const layouts = [
                   <img
                     class="scene-image"
                     src={image}
+                {...imageSize(image)}
                     alt={
                       `IRL — imagem ${index + 1}`
                     }
