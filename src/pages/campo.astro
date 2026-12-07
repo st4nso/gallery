@@ -3,6 +3,7 @@ import Seo from '../components/Seo.astro';
 import fs from 'node:fs';
 import path from 'node:path';
 import { projects } from '../data/projects';
+import { imageSize } from '../data/imageSize';
 
 const STAGE_WIDTH = 2900;
 const STAGE_HEIGHT = 2000;
@@ -247,7 +248,7 @@ function getHref(slug: string) {
                   </div>
                   {image && (
                     <div class="field-media">
-                      <img src={image} alt="FEED" draggable="false" loading="lazy" decoding="async" />
+                      <img src={image} {...imageSize(image)} alt="FEED" draggable="false" loading="lazy" decoding="async" />
                     </div>
                   )}
                   <div class="feed-ad-foot">
@@ -260,7 +261,7 @@ function getHref(slug: string) {
                   {image ? (
                     <div class="field-media">
                       <img
-                        src={image}
+                        src={image} {...imageSize(image)}
                         alt={project.title}
                         draggable="false"
                         loading={project.slug === 'nomofobia' ? 'eager' : 'lazy'}
