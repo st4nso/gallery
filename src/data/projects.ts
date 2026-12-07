@@ -1013,6 +1013,100 @@ export const projects: Project[] = [
 
   /*
   =========================================================
+  SEM TÍTULO
+  =========================================================
+  */
+
+  {
+    slug: 'sem-titulo',
+
+    title: 'SEM TÍTULO',
+
+    year: '2026',
+
+    type: 'Editorial',
+
+    roles: [
+      'Fotografia',
+      'Edição'
+    ],
+
+    categories: [
+      'fotografia',
+      'edição'
+    ],
+
+    description: '',
+
+    hero:
+      '/images/sem-titulo/foto-12.jpg',
+
+    fieldImage:
+      '/images/sem-titulo/foto-4.jpg',
+
+    gallery: [
+      '/images/sem-titulo/foto-4.jpg',
+      '/images/sem-titulo/foto-1.jpg',
+      '/images/sem-titulo/foto-2.jpg',
+      '/images/sem-titulo/foto-3.jpg',
+      '/images/sem-titulo/foto-1-2.jpg',
+      '/images/sem-titulo/foto-5.jpg',
+      '/images/sem-titulo/foto-6.jpg',
+      '/images/sem-titulo/foto-7.jpg',
+      '/images/sem-titulo/foto-8.jpg',
+      '/images/sem-titulo/foto-9.jpg',
+      '/images/sem-titulo/foto-10.jpg',
+      '/images/sem-titulo/foto-11.jpg',
+      '/images/sem-titulo/foto-13.jpg'
+    ],
+
+    credits: [
+      {
+        label: 'Designer',
+        value: 'Lucas Brandolim'
+      },
+
+      {
+        label: 'Modelo',
+        value: 'Lucas Brandolim'
+      },
+
+      {
+        label: 'Styling',
+        value: 'Lucas Lagoa'
+      },
+
+      {
+        label: 'Fotografia',
+        value: 'Lucas Stanso'
+      }
+    ],
+
+    motion: 'still',
+
+    field: {
+      x: 1150,
+      y: 1580,
+
+      width: 170,
+
+      imageHeight: 225,
+
+      fit: 'cover',
+
+      objectPosition:
+        'center center',
+
+      opacity: 1,
+
+      z: 3
+    },
+
+    zone: 'fashion'
+  },
+
+  /*
+  =========================================================
   SEM DOC
   =========================================================
   */
@@ -2039,8 +2133,7 @@ export const projects: Project[] = [
       'edição'
     ],
 
-    description:
-      'Editorial desenvolvido a partir da música MC Brinquedo vs Björk & Omar Souleyman — Pau na Crystalline.',
+    description: '',
 
     hero:
       '/images/cristal/foto1.jpg',
