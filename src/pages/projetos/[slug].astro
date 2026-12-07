@@ -187,7 +187,10 @@ const titleSizeClass =
       ? 'title-medium'
       : titleLength <= 12
         ? 'title-long'
-        : 'title-xlong';
+        : titleLength <= 20
+          ? 'title-xlong'
+          // títulos muito longos (ex.: nome de single duplo) quebram em mais de uma linha
+          : 'title-xlong title-wrap';
 
 
 /*
@@ -546,6 +549,13 @@ const randomGalleryData =
 
     }
 
+
+
+    .title-wrap {
+      width: auto;
+      white-space: normal;
+      line-height: .92;
+    }
 
 
     /*
