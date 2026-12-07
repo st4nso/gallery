@@ -734,11 +734,13 @@ export const projects: Project[] = [
 
     roles: [
       'Fotografia',
+      'Direção de arte',
       'Edição'
     ],
 
     categories: [
       'fotografia',
+      'direção de arte',
       'edição'
     ],
 
@@ -771,13 +773,33 @@ export const projects: Project[] = [
 
     credits: [
       {
-        label: 'Coleção',
+        label: 'Direção criativa',
         value: 'Clara Ruiz'
+      },
+
+      {
+        label: 'Direção de arte',
+        value: 'Clara Ruiz, Italo G e Lucas Stanso'
+      },
+
+      {
+        label: 'Styling',
+        value: 'Clara Ruiz e Gustavo Belmonte'
       },
 
       {
         label: 'Fotografia',
         value: 'Lucas Stanso'
+      },
+
+      {
+        label: 'Beauty',
+        value: 'Clara Prado'
+      },
+
+      {
+        label: 'Modelos',
+        value: 'Bella Nabel, José Fornanciari e Maria Rabelo'
       }
     ],
 
@@ -852,13 +874,18 @@ export const projects: Project[] = [
 
     credits: [
       {
-        label: 'Joias',
+        label: 'Joias e direção',
         value: 'Jade Russi'
       },
 
       {
         label: 'Fotografia',
         value: 'Lucas Stanso'
+      },
+
+      {
+        label: 'Modelos',
+        value: 'Emily, Sofia, Lorena e Julia'
       }
     ],
 
@@ -912,7 +939,7 @@ export const projects: Project[] = [
     ],
 
     description:
-      'Editorial com as bolsas de UNTITLED CRAFT, desenvolvidas por encomenda para uma cliente.',
+      'Editorial com as bolsas de UNTITLED CRAFT, desenvolvidas por Lucas Stanso e Laura Menezes por encomenda para uma cliente.',
 
     hero:
       '/images/untitled-craft/foto-9711.jpg',
@@ -935,12 +962,27 @@ export const projects: Project[] = [
     credits: [
       {
         label: 'Bolsas',
-        value: 'Lucas Stanso'
+        value: 'Lucas Stanso e Laura Menezes'
       },
 
       {
         label: 'Fotografia',
         value: 'Lucas Stanso'
+      },
+
+      {
+        label: 'Styling',
+        value: 'Nato Almeida'
+      },
+
+      {
+        label: 'Maquiagem',
+        value: 'Mimi de Maria'
+      },
+
+      {
+        label: 'Modelo',
+        value: 'Sarah Trunk'
       }
     ],
 
@@ -1126,6 +1168,16 @@ export const projects: Project[] = [
       {
         label: 'Fotografia',
         value: 'Lucas Stanso'
+      },
+
+      {
+        label: 'Styling',
+        value: 'Nato Almeida'
+      },
+
+      {
+        label: 'Realização',
+        value: 'oro.wav'
       }
     ],
 
