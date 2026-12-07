@@ -753,7 +753,7 @@ export const projects: Project[] = [
       '/images/palato/foto-11.jpg',
 
     gallery: [
-      '/images/palato/foto-9810.jpg',
+      '/images/palato/foto-9880.jpg',
       '/images/palato/foto-1-4.jpg',
       '/images/palato/foto-2.jpg',
       '/images/palato/foto-1-6.jpg',
@@ -1751,12 +1751,12 @@ export const projects: Project[] = [
     motion: 'float',
 
     field: {
-      x: 2185,
-      y: 1110,
+      x: 2110,
+      y: 1100,
 
-      width: 155,
+      width: 235,
 
-      imageHeight: 205,
+      imageHeight: 310,
 
       fit: 'cover',
 
