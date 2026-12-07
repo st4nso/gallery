@@ -753,9 +753,7 @@ export const projects: Project[] = [
       '/images/palato/foto-11.jpg',
 
     gallery: [
-      '/images/palato/foto-1-2.jpg',
-      '/images/palato/foto-1-3.jpg',
-      '/images/palato/foto-1-5.jpg',
+      '/images/palato/foto-9810.jpg',
       '/images/palato/foto-1-4.jpg',
       '/images/palato/foto-2.jpg',
       '/images/palato/foto-1-6.jpg',
