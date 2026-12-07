@@ -1,22 +1,14 @@
-# STANSO — portfólio principal / v0.4
+# STANSO — portfólio
 
-Modos: **CAMPO + ÍNDICE**.
+Site de Lucas Stanso: fotografia de moda, direção de arte e styling. Publicado em https://stanso.com.br (Astro + GitHub Pages).
 
-Nesta versão:
-- preview do CAMPO corrigido: fechar e “abrir projeto” são interativos;
-- imagem do preview usa `contain`, sem recorte forçado;
-- HERO, imagem do CAMPO e galeria são controlados separadamente;
-- créditos completos conhecidos foram adicionados aos projetos;
-- SENTINEL@404 entrou no site;
-- projetos secundários/arquivo agora aparecem como miniaturas no CAMPO;
-- região sutil de AO VIVO / EVENTOS / BACKSTAGE foi criada;
-- textos de SCROLL foram centralizados em `src/data/scroll.ts`;
-- textos, créditos, seleção fotográfica e posição no mapa ficam concentrados em `src/data/projects.ts`;
-- imagens de publicação/processo de SCROLL também podem ser trocadas em `src/data/scroll.ts`.
+- **CAMPO** (`/`): mapa de projetos com zoom; no celular vira lista.
+- **ÍNDICE** (`/indice`): lista com busca, filtros por área e por função, e contato.
+- **Projetos** (`/projetos/<slug>`): dados em `src/data/projects.ts`.
 
-Leia **EDITAR_SITE.md** antes de mexer nas fotos ou textos.
+Para editar fotos, textos, créditos e posições, leia **EDITAR_SITE.md**.
 
-## Rodar
+## Rodar no computador
 
 ```bash
 npm install
@@ -24,3 +16,7 @@ npm run dev
 ```
 
 Abra o endereço mostrado pelo Astro, normalmente `http://localhost:4321/`.
+
+## Publicar
+
+Todo envio para a branch `main` publica o site sozinho (GitHub Actions → GitHub Pages).

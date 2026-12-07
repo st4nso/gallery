@@ -149,6 +149,15 @@ export const projects: Project[] = [
 
     motion: 'still',
 
+    field: {
+      x: 825,
+      y: 650,
+      width: 610,
+      imageHeight: 170,
+      opacity: 1,
+      z: 10
+    },
+
     zone: 'scroll'
   },
 
@@ -293,19 +302,12 @@ export const projects: Project[] = [
     field: {
       x: 140,
       y: 160,
-
       width: 455,
-
       imageHeight: 540,
-
       fit: 'cover',
-
-      objectPosition:
-        'center center',
-
+      objectPosition: 'center center',
       opacity: 1,
-
-      z: 8
+      z: 9
     },
 
     zone: 'scroll'
@@ -424,20 +426,13 @@ export const projects: Project[] = [
 
     field: {
       x: 760,
-      y: 1080,
-
+      y: 1110,
       width: 255,
-
       imageHeight: 335,
-
       fit: 'cover',
-
-      objectPosition:
-        'center center',
-
-      opacity: 0.95,
-
-      z: 7
+      objectPosition: 'center center',
+      opacity: 1,
+      z: 8
     },
 
     zone: 'scroll'
@@ -526,21 +521,14 @@ export const projects: Project[] = [
     motion: 'drift-b',
 
     field: {
-      x: 1680,
-      y: 780,
-
+      x: 1660,
+      y: 730,
       width: 260,
-
       imageHeight: 360,
-
-      fit: 'cover',
-
-      objectPosition:
-        'center center',
-
-      opacity: 0.96,
-
-      z: 7
+      fit: 'contain',
+      objectPosition: 'center center',
+      opacity: 1,
+      z: 8
     },
 
     zone: 'scroll'
@@ -662,18 +650,14 @@ export const projects: Project[] = [
     motion: 'drift-c',
 
     field: {
-      x: 1950,
-      y: 1160,
-
-      width: 195,
-
-      imageHeight: 255,
-
+      x: 1600,
+      y: 1450,
+      width: 205,
+      imageHeight: 275,
       fit: 'cover',
-
-      opacity: 0.82,
-
-      z: 5
+      objectPosition: 'center center',
+      opacity: 1,
+      z: 7
     },
 
     zone: 'scroll'
@@ -1137,18 +1121,14 @@ export const projects: Project[] = [
     motion: 'still',
 
     field: {
-      x: 1300,
+      x: 1940,
       y: 130,
-
       width: 225,
-
       imageHeight: 275,
-
       fit: 'cover',
-
-      opacity: 0.98,
-
-      z: 7
+      objectPosition: 'center center',
+      opacity: 1,
+      z: 5
     },
 
     zone: 'music'
@@ -1360,18 +1340,11 @@ export const projects: Project[] = [
     field: {
       x: 1580,
       y: 220,
-
       width: 230,
-
       imageHeight: 170,
-
       fit: 'cover',
-
-      objectPosition:
-        'center center',
-
+      objectPosition: 'center center',
       opacity: 1,
-
       z: 6
     },
 
@@ -1475,20 +1448,13 @@ export const projects: Project[] = [
     motion: 'drift-b',
 
     field: {
-      x: 1600,
-      y: 1450,
-
+      x: 2000,
+      y: 480,
       width: 205,
-
       imageHeight: 265,
-
       fit: 'cover',
-
-      objectPosition:
-        'center center',
-
+      objectPosition: 'center center',
       opacity: 1,
-
       z: 5
     },
 
@@ -1645,7 +1611,7 @@ export const projects: Project[] = [
 
       '/images/sentinel/IMG_5281.webp',
 
-      '/images/sentinel/IMG_5371.JPG',
+      '/images/sentinel/IMG_5371.webp',
 
       '/images/sentinel/IMG_5472.webp'
     ],
@@ -2026,18 +1992,11 @@ export const projects: Project[] = [
     field: {
       x: 310,
       y: 1450,
-
       width: 165,
-
       imageHeight: 215,
-
       fit: 'cover',
-
-      objectPosition:
-        'center center',
-
+      objectPosition: 'center center',
       opacity: 1,
-
       z: 3
     },
 

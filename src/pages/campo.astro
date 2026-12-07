@@ -42,111 +42,11 @@ const orderedProjects = [...projects].sort((a, b) => {
   return aIndex - bIndex;
 });
 
-const fieldOverrides: Record<
-  string,
-  {
-    x: number;
-    y: number;
-    width: number;
-    imageHeight?: number;
-    fit?: 'cover' | 'contain';
-    objectPosition?: string;
-    opacity?: number;
-    z?: number;
-  }
-> = {
-  scroll: {
-    x: 825,
-    y: 650,
-    width: 610,
-    imageHeight: 170,
-    opacity: 1,
-    z: 10
-  },
-  nomofobia: {
-    x: 140,
-    y: 160,
-    width: 455,
-    imageHeight: 540,
-    fit: 'cover',
-    objectPosition: 'center center',
-    opacity: 1,
-    z: 9
-  },
-  plt: {
-    x: 760,
-    y: 1110,
-    width: 255,
-    imageHeight: 335,
-    fit: 'cover',
-    objectPosition: 'center center',
-    opacity: 1,
-    z: 8
-  },
-  feed: {
-    x: 1660,
-    y: 730,
-    width: 260,
-    imageHeight: 360,
-    fit: 'contain',
-    objectPosition: 'center center',
-    opacity: 1,
-    z: 8
-  },
-  irl: {
-    x: 1600,
-    y: 1450,
-    width: 205,
-    imageHeight: 275,
-    fit: 'cover',
-    objectPosition: 'center center',
-    opacity: 1,
-    z: 7
-  },
-  'sem-doc': {
-    x: 1940,
-    y: 130,
-    width: 225,
-    imageHeight: 275,
-    fit: 'cover',
-    objectPosition: 'center center',
-    opacity: 1,
-    z: 5
-  },
-  'memorias-de-marte': {
-    x: 1580,
-    y: 220,
-    width: 230,
-    imageHeight: 170,
-    fit: 'cover',
-    objectPosition: 'center center',
-    opacity: 1,
-    z: 6
-  },
-  'nunca-mais-do-mesmo': {
-    x: 2000,
-    y: 480,
-    width: 205,
-    imageHeight: 265,
-    fit: 'cover',
-    objectPosition: 'center center',
-    opacity: 1,
-    z: 5
-  },
-  'arquivo-pb': {
-    x: 310,
-    y: 1450,
-    width: 165,
-    imageHeight: 215,
-    fit: 'cover',
-    objectPosition: 'center center',
-    opacity: 1,
-    z: 3
-  }
-};
+
 
 function getField(project: typeof projects[number]) {
-  return fieldOverrides[project.slug] ?? project.field;
+  // Posição e tamanho de cada capa no CAMPO: campo `field` em src/data/projects.ts
+  return project.field;
 }
 
 function getFieldImage(project: typeof projects[number]) {

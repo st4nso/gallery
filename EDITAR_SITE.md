@@ -1,325 +1,90 @@
 # Como editar o site STANSO
 
-Este site foi organizado para você conseguir trocar **imagem principal, imagem do CAMPO, seleção da galeria, ordem das fotos, textos e créditos** sem mexer no layout.
+O site tem duas páginas principais:
 
-## 1. O arquivo mais importante: `src/data/projects.ts`
+- **CAMPO** (página inicial, `/`): o mapa com as capas dos projetos. No computador dá para arrastar e usar a barra de zoom (canto inferior direito). No celular vira uma lista.
+- **ÍNDICE** (`/indice`): lista com busca, filtros por área (MODA / MÚSICA / ARQUIVO) e por função, e a seção de contato.
 
-Quase tudo de cada projeto fica neste arquivo.
+Quase tudo de cada projeto fica em **`src/data/projects.ts`**. Os textos da página da SCROLL ficam em `src/data/scroll.ts`.
 
-Procure pelo projeto, por exemplo:
+---
+
+## 1. Um projeto em `src/data/projects.ts`
 
 ```ts
 {
-  slug: 'plt',
-  title: 'PLT',
+  slug: 'palato',                 // endereço: /projetos/palato
+  title: 'PALATO',
   year: '2026',
+  type: 'Editorial',              // aparece no ÍNDICE
+  roles: ['Fotografia', 'Direção de arte', 'Edição'],   // suas funções (aparecem na página)
+  categories: ['fotografia', 'direção de arte', 'edição'], // filtros por função no ÍNDICE
 
-  hero: '/images/plt/foto9.webp',
-  fieldImage: '/images/plt/foto9.webp',
+  description: '',                // texto do projeto; vazio = página só com créditos
 
-  gallery: [
-    '/images/plt/foto4.webp',
-    '/images/plt/foto1.webp',
-    '/images/plt/foto6.webp',
+  hero: '/images/palato/foto-1.webp',        // foto principal da página
+  fieldImage: '/images/palato/foto-11.webp', // capa no CAMPO (se não tiver, usa a hero)
+
+  gallery: [                       // fotos da página, nesta ordem
+    '/images/palato/foto-9805.webp',
+    '/images/palato/foto-1-4.webp',
   ],
-
-  description: 'Texto do projeto...',
 
   credits: [
-    { label: 'Fotografia', value: 'Lucas Stanso' },
-    // etc.
-  ],
-
-  field: {
-    x: 360,
-    y: 1160,
-    width: 310,
-    imageHeight: 430,
-    fit: 'cover'
-  },
-}
-```
-
-### Trocar a imagem principal / HERO
-
-Altere apenas:
-
-```ts
-hero: '/images/plt/NOVA-FOTO.jpg',
-```
-
-A imagem `hero` aparece:
-- como imagem principal da página do projeto;
-- no preview que abre ao clicar no projeto dentro do CAMPO.
-
-### Trocar apenas a imagem do mapa / CAMPO
-
-Altere:
-
-```ts
-fieldImage: '/images/plt/NOVA-CAPA-DO-MAPA.jpg',
-```
-
-Assim você pode usar uma foto no mapa e outra foto como hero da página.
-
-### Remover fotos que você não quer na seleção
-
-Dentro de `gallery`, simplesmente APAGUE a linha da foto.
-
-Antes:
-
-```ts
-gallery: [
-  '/images/plt/foto4.webp',
-  '/images/plt/foto1.webp',
-  '/images/plt/foto6.webp',
-],
-```
-
-Depois:
-
-```ts
-gallery: [
-  '/images/plt/foto4.webp',
-  '/images/plt/foto6.webp',
-],
-```
-
-### Alterar a ordem das fotos
-
-A ordem da lista é a ordem da galeria. Basta mover as linhas.
-
-### Adicionar uma nova foto
-
-1. Coloque o arquivo na pasta do projeto, por exemplo:
-   `public/images/plt/minha-foto-nova.jpg`
-2. Adicione na lista:
-
-```ts
-'/images/plt/minha-foto-nova.jpg',
-```
-
-Não é necessário converter para WebP. JPG, JPEG, PNG e WebP funcionam.
-
----
-
-## 2. Trocar arquivos por versões em alta qualidade
-
-As imagens locais ficam em:
-
-```text
-public/images/
-```
-
-Exemplo:
-
-```text
-public/images/nomofobia/foto1.webp
-public/images/plt/foto9.webp
-public/images/feed/foto13.webp
-```
-
-### Método mais fácil
-
-Se a nova imagem tiver **o mesmo nome e a mesma extensão**, basta substituir o arquivo.
-
-Exemplo: substitua
-
-```text
-public/images/plt/foto9.webp
-```
-
-por uma versão melhor também chamada `foto9.webp`.
-
-Nenhuma linha de código precisa mudar.
-
-### Se o nome mudar
-
-Coloque o novo arquivo na pasta e atualize o caminho em `projects.ts`.
-
-Alguns projetos mais antigos ainda estão temporariamente puxando imagens do repositório antigo do GitHub. Você vai reconhecer caminhos que começam com `gh(...)`. Quando tiver as versões finais em alta, o ideal é trazê-las para `public/images/NOME-DO-PROJETO/` e trocar os caminhos no arquivo.
-
----
-
-## 3. Alterar textos dos projetos
-
-Os textos curtos de cada projeto ficam em:
-
-```text
-src/data/projects.ts
-```
-
-Procure:
-
-```ts
-description: '...'
-```
-
-Você pode reescrever livremente o conteúdo entre aspas.
-
----
-
-## 4. Alterar textos de SCROLL
-
-Como SCROLL é muito maior, os textos dele foram separados em:
-
-```text
-src/data/scroll.ts
-```
-
-Ali ficam:
-- texto de abertura;
-- introdução da pesquisa;
-- textos dos quatro capítulos;
-- trecho central/tese;
-- textos da publicação;
-- textos dos quatro editoriais dentro de Scroll;
-- texto do processo;
-- seleção das imagens de publicação e processo.
-
-Ou seja: para corrigir frases de Scroll, comece por `src/data/scroll.ts`, não pelo HTML da página.
-
----
-
-## 5. Alterar créditos
-
-No projeto em `projects.ts`, procure:
-
-```ts
-credits: [
-  { label: 'Fotografia', value: 'Nome' },
-  { label: 'Styling', value: 'Nome' },
-]
-```
-
-Para acrescentar alguém:
-
-```ts
-{ label: 'Assistência', value: 'Nome da pessoa' },
-```
-
-Para corrigir um nome, mude apenas o valor.
-
----
-
-## 6. Mudar tamanho e posição de um projeto no CAMPO
-
-Cada projeto tem algo parecido com:
-
-```ts
-field: {
-  x: 1700,
-  y: 1270,
-  width: 220,
-  imageHeight: 300,
-  fit: 'cover',
-  opacity: .9
-}
-```
-
-- `x`: posição horizontal;
-- `y`: posição vertical;
-- `width`: largura da miniatura;
-- `imageHeight`: altura da miniatura;
-- `opacity`: presença visual, de `0` a `1`;
-- `fit: 'cover'`: a imagem preenche o quadro e pode cortar bordas;
-- `fit: 'contain'`: mostra a imagem inteira dentro do quadro;
-- `objectPosition`: permite escolher qual parte da foto fica priorizada quando `cover` é usado.
-
-Exemplo:
-
-```ts
-field: {
-  x: 2200,
-  y: 500,
-  width: 120,
-  imageHeight: 160,
-  fit: 'cover',
-  objectPosition: 'center top',
-  opacity: .65
-}
-```
-
-Isso é útil para deixar trabalhos secundários quase como pequenos achados no mapa.
-
----
-
-## 7. Adicionar um novo projeto
-
-Duplique um bloco completo dentro do array `projects` em:
-
-```text
-src/data/projects.ts
-```
-
-Troque:
-- `slug` — endereço, sem espaço;
-- `title`;
-- `year`;
-- `roles`;
-- `hero`;
-- `fieldImage`;
-- `gallery`;
-- `description`;
-- `credits`;
-- `field`.
-
-Exemplo futuro para shows:
-
-```ts
-{
-  slug: 'ao-vivo',
-  title: 'AO VIVO',
-  year: '2025—2026',
-  roles: ['fotografia', 'ao vivo', 'eventos'],
-  type: 'arquivo',
-  hero: '/images/ao-vivo/show01.jpg',
-  fieldImage: '/images/ao-vivo/show01.jpg',
-  gallery: [
-    '/images/ao-vivo/show02.jpg',
-    '/images/ao-vivo/show03.jpg',
-  ],
-  description: 'Seleção de fotografia de shows e eventos.',
-  credits: [
+    { label: 'Direção criativa', value: 'Clara Ruiz' },
     { label: 'Fotografia', value: 'Lucas Stanso' },
   ],
-  layout: 'documentary',
-  field: {
-    x: 2250,
-    y: 650,
-    width: 150,
-    imageHeight: 210,
-    fit: 'cover',
-    opacity: .7,
+
+  field: {                         // posição e tamanho da capa no CAMPO (computador)
+    x: 1110, y: 960,               // posição no mapa (o mapa tem 2900 x 2000)
+    width: 400,                    // largura da capa
+    imageHeight: 500,              // altura da foto
+    fit: 'cover',                  // 'cover' recorta, 'contain' mostra inteira
+    z: 9                           // quem fica por cima quando encosta
   },
-},
+
+  zone: 'fashion'                  // área: 'scroll' ou 'fashion' = MODA,
+                                   //       'music' = MÚSICA, 'archive' = ARQUIVO
+}
 ```
 
-Automaticamente ele entra no ÍNDICE e, se tiver `field` + `fieldImage`, também entra no CAMPO.
+A ordem dos projetos neste arquivo define o botão **PRÓXIMO** no fim de cada página.
 
----
+## 2. Ordem no celular e no CAMPO
 
-## 8. Onde estão as páginas e o visual
+A ordem da lista do CAMPO no celular fica em `src/pages/campo.astro`, na lista `projectOrder` (separada em MODA, MÚSICA e ARQUIVO). Um projeto que não estiver na lista vai para o fim.
 
-Só mexa nestes arquivos quando quiser alterar comportamento ou layout:
+## 3. Adicionar um projeto novo
 
-```text
-src/pages/campo.astro
-src/pages/indice.astro
-src/pages/projetos/[slug].astro
-src/styles/global.css
-```
+1. Crie uma pasta em `public/images/` com o nome do projeto (sem acento é mais seguro) e coloque as fotos. Pode ser JPG, PNG ou TIFF.
+2. Copie um projeto parecido em `src/data/projects.ts`, troque `slug`, título, fotos, créditos, `field` e `zone`. Pode citar as fotos com a extensão original (`.jpg`, `.tif`...).
+3. Coloque o `slug` em `projectOrder`, no `src/pages/campo.astro`.
+4. Rode o otimizador (próximo item).
+5. Envie para o GitHub (`main`). O site é publicado sozinho em 1 a 2 minutos.
 
-Para trocar fotos, textos, créditos e seleção, você normalmente NÃO precisa tocar neles.
-
----
-
-## 9. Ver as alterações
-
-Com o terminal aberto na pasta do site:
+## 4. Otimizador de imagens
 
 ```bash
-npm run dev
+pip install pillow        # só na primeira vez
+python otimizar_portfolio.py
 ```
 
-Salve o arquivo editado. O Astro normalmente atualiza o navegador sozinho.
+Ele:
+
+- converte as fotos novas para WebP (até 2400 px, cores em sRGB) e atualiza os caminhos no código;
+- gera a miniatura leve de cada projeto para o CAMPO (`public/images/_campo/`);
+- gera a imagem de prévia de link de cada projeto (`public/og/`), usada no WhatsApp, Instagram etc.;
+- atualiza a tabela de tamanhos das imagens (`src/data/image-sizes.json`), que evita que a página "pule" ao carregar.
+
+Rode sempre que trocar ou adicionar fotos. Se esquecer, o site continua funcionando, só fica mais pesado e sem a prévia do projeto novo.
+
+## 5. O que é automático
+
+- **Google e prévia de link**: título, descrição (texto do projeto ou, se vazio, tipo, ano e créditos) e imagem de cada página. Componente: `src/components/Seo.astro`.
+- **Sitemap**: `/sitemap.xml` lista todos os projetos sozinho.
+- **Página 404**: `src/pages/404.astro`.
+- **Ícone da aba**: `public/favicon.svg`, `public/favicon-32.png` e `public/apple-touch-icon.png`.
+
+## 6. Páginas com layout próprio
+
+FEED, IRL, SEM DOC e I'M SO PROUD OF U têm páginas próprias em `src/pages/projetos/`. Os dados (fotos, créditos) continuam vindo de `projects.ts`; o layout é que é diferente. Os outros projetos usam o modelo comum `src/pages/projetos/[slug].astro`.
