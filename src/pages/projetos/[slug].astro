@@ -4212,9 +4212,11 @@ const randomGalleryData =
             </div>
 
 
-            <p class="description">
-              {project.description}
-            </p>
+            {project.description && (
+              <p class="description">
+                {project.description}
+              </p>
+            )}
 
           </div>
 

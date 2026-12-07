@@ -744,8 +744,7 @@ export const projects: Project[] = [
       'edição'
     ],
 
-    description:
-      'Editorial para a coleção PALATO, de Clara Ruiz.',
+    description: '',
 
     hero:
       '/images/palato/foto-1.jpg',
@@ -851,8 +850,7 @@ export const projects: Project[] = [
       'edição'
     ],
 
-    description:
-      'Fotografias da coleção de joias de Jade Russi, desenvolvida em seu trabalho de conclusão de curso.',
+    description: '',
 
     hero:
       '/images/corpo-simbolico/foto-4.jpg',
@@ -938,8 +936,7 @@ export const projects: Project[] = [
       'edição'
     ],
 
-    description:
-      'Editorial com as bolsas de UNTITLED CRAFT, desenvolvidas por Lucas Stanso e Laura Menezes por encomenda para uma cliente.',
+    description: '',
 
     hero:
       '/images/untitled-craft/foto-9711.jpg',
@@ -1134,8 +1131,7 @@ export const projects: Project[] = [
       'edição'
     ],
 
-    description:
-      'Fotografias para o single duplo PODE SE DIVERTIR + BABY CE TA ONDE?, de Viken. O editorial virou a capa do lançamento.',
+    description: '',
 
     hero:
       '/images/pode-se-divertir/foto-21.jpg',
