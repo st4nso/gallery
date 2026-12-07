@@ -719,6 +719,256 @@ export const projects: Project[] = [
 
   /*
   =========================================================
+  PALATO
+  =========================================================
+  */
+
+  {
+    slug: 'palato',
+
+    title: 'PALATO',
+
+    year: '2026',
+
+    type: 'Editorial',
+
+    roles: [
+      'Fotografia',
+      'Edição'
+    ],
+
+    categories: [
+      'fotografia',
+      'edição'
+    ],
+
+    description:
+      'Editorial para a coleção PALATO, de Clara Ruiz.',
+
+    hero:
+      '/images/palato/foto-1.jpg',
+
+    fieldImage:
+      '/images/palato/foto-11.jpg',
+
+    gallery: [
+      '/images/palato/foto-1-2.jpg',
+      '/images/palato/foto-1-3.jpg',
+      '/images/palato/foto-1-5.jpg',
+      '/images/palato/foto-1-4.jpg',
+      '/images/palato/foto-2.jpg',
+      '/images/palato/foto-1-6.jpg',
+      '/images/palato/foto-4.jpg',
+      '/images/palato/foto-5.jpg',
+      '/images/palato/foto-3.jpg',
+      '/images/palato/foto-8.jpg',
+      '/images/palato/foto-9.jpg',
+      '/images/palato/foto-7.jpg',
+      '/images/palato/foto-6.jpg',
+      '/images/palato/foto-11.jpg',
+      '/images/palato/foto-10.jpg'
+    ],
+
+    credits: [
+      {
+        label: 'Coleção',
+        value: 'Clara Ruiz'
+      },
+
+      {
+        label: 'Fotografia',
+        value: 'Lucas Stanso'
+      }
+    ],
+
+    motion: 'still',
+
+    field: {
+      x: 1110,
+      y: 960,
+
+      width: 400,
+
+      imageHeight: 500,
+
+      fit: 'cover',
+
+      objectPosition:
+        'center center',
+
+      opacity: 1,
+
+      z: 9
+    },
+
+    zone: 'fashion'
+  },
+
+  /*
+  =========================================================
+  CORPO SIMBÓLICO
+  =========================================================
+  */
+
+  {
+    slug: 'corpo-simbolico',
+
+    title: 'CORPO SIMBÓLICO',
+
+    year: '2026',
+
+    type: 'Fotografia / Joalheria',
+
+    roles: [
+      'Fotografia',
+      'Edição'
+    ],
+
+    categories: [
+      'fotografia',
+      'edição'
+    ],
+
+    description:
+      'Fotografias da coleção de joias de Jade Russi, desenvolvida em seu trabalho de conclusão de curso.',
+
+    hero:
+      '/images/corpo-simbolico/foto-4.jpg',
+
+    fieldImage:
+      '/images/corpo-simbolico/foto-10.jpg',
+
+    gallery: [
+      '/images/corpo-simbolico/foto-3.jpg',
+      '/images/corpo-simbolico/foto-1.jpg',
+      '/images/corpo-simbolico/foto-6.jpg',
+      '/images/corpo-simbolico/foto-9.jpg',
+      '/images/corpo-simbolico/foto-5.jpg',
+      '/images/corpo-simbolico/foto-2.jpg',
+      '/images/corpo-simbolico/foto-7.jpg',
+      '/images/corpo-simbolico/foto-8.jpg',
+      '/images/corpo-simbolico/foto-10.jpg'
+    ],
+
+    credits: [
+      {
+        label: 'Joias',
+        value: 'Jade Russi'
+      },
+
+      {
+        label: 'Fotografia',
+        value: 'Lucas Stanso'
+      }
+    ],
+
+    motion: 'still',
+
+    field: {
+      x: 700,
+      y: 150,
+
+      width: 300,
+
+      imageHeight: 400,
+
+      fit: 'cover',
+
+      objectPosition:
+        'center center',
+
+      opacity: 1,
+
+      z: 6
+    },
+
+    zone: 'fashion'
+  },
+
+  /*
+  =========================================================
+  UNTITLED CRAFT
+  =========================================================
+  */
+
+  {
+    slug: 'untitled-craft',
+
+    title: 'UNTITLED CRAFT',
+
+    year: '2026',
+
+    type: 'Editorial / Acessórios',
+
+    roles: [
+      'Fotografia',
+      'Desenvolvimento das bolsas',
+      'Edição'
+    ],
+
+    categories: [
+      'fotografia',
+      'edição'
+    ],
+
+    description:
+      'Editorial com as bolsas de UNTITLED CRAFT, desenvolvidas por encomenda para uma cliente.',
+
+    hero:
+      '/images/untitled-craft/foto-9711.jpg',
+
+    fieldImage:
+      '/images/untitled-craft/foto-3.jpg',
+
+    gallery: [
+      '/images/untitled-craft/foto-3.jpg',
+      '/images/untitled-craft/foto-4.jpg',
+      '/images/untitled-craft/foto-1.jpg',
+      '/images/untitled-craft/foto-2.jpg',
+      '/images/untitled-craft/foto-5.jpg',
+      '/images/untitled-craft/foto-8.jpg',
+      '/images/untitled-craft/foto-6.jpg',
+      '/images/untitled-craft/foto-7.jpg',
+      '/images/untitled-craft/foto-9716.jpg'
+    ],
+
+    credits: [
+      {
+        label: 'Bolsas',
+        value: 'Lucas Stanso'
+      },
+
+      {
+        label: 'Fotografia',
+        value: 'Lucas Stanso'
+      }
+    ],
+
+    motion: 'still',
+
+    field: {
+      x: 1120,
+      y: 170,
+
+      width: 300,
+
+      imageHeight: 380,
+
+      fit: 'cover',
+
+      objectPosition:
+        'center center',
+
+      opacity: 1,
+
+      z: 6
+    },
+
+    zone: 'fashion'
+  },
+
+  /*
+  =========================================================
   SEM DOC
   =========================================================
   */
@@ -811,6 +1061,96 @@ export const projects: Project[] = [
   },
 
 
+
+  /*
+  =========================================================
+  PODE SE DIVERTIR + BABY CE TA ONDE?
+  =========================================================
+  */
+
+  {
+    slug: 'pode-se-divertir',
+
+    title: 'PODE SE DIVERTIR + BABY CE TA ONDE?',
+
+    year: '2026',
+
+    type: 'Fotografia / Música',
+
+    roles: [
+      'Fotografia',
+      'Edição'
+    ],
+
+    categories: [
+      'fotografia',
+      'edição'
+    ],
+
+    description:
+      'Fotografias para o single duplo PODE SE DIVERTIR + BABY CE TA ONDE?, de Viken. O editorial virou a capa do lançamento.',
+
+    hero:
+      '/images/pode-se-divertir/foto-21.jpg',
+
+    fieldImage:
+      '/images/pode-se-divertir/foto-6.jpg',
+
+    gallery: [
+      '/images/pode-se-divertir/foto-27.jpg',
+      '/images/pode-se-divertir/foto-1.jpg',
+      '/images/pode-se-divertir/foto-6.jpg',
+      '/images/pode-se-divertir/foto-7.jpg',
+      '/images/pode-se-divertir/foto-2.jpg',
+      '/images/pode-se-divertir/foto-4.jpg',
+      '/images/pode-se-divertir/foto-9.jpg',
+      '/images/pode-se-divertir/foto-10.jpg',
+      '/images/pode-se-divertir/foto-11.jpg',
+      '/images/pode-se-divertir/foto-12.jpg',
+      '/images/pode-se-divertir/foto-13.jpg',
+      '/images/pode-se-divertir/foto-14.jpg',
+      '/images/pode-se-divertir/foto-15.jpg',
+      '/images/pode-se-divertir/foto-16.jpg',
+      '/images/pode-se-divertir/foto-19.jpg',
+      '/images/pode-se-divertir/foto-20.jpg',
+      '/images/pode-se-divertir/foto-22.jpg',
+      '/images/pode-se-divertir/foto-24.jpg'
+    ],
+
+    credits: [
+      {
+        label: 'Artista',
+        value: 'Viken'
+      },
+
+      {
+        label: 'Fotografia',
+        value: 'Lucas Stanso'
+      }
+    ],
+
+    motion: 'still',
+
+    field: {
+      x: 2230,
+      y: 120,
+
+      width: 230,
+
+      imageHeight: 230,
+
+      fit: 'cover',
+
+      objectPosition:
+        'center center',
+
+      opacity: 1,
+
+      z: 5
+    },
+
+    zone: 'music'
+  },
 
   /*
   =========================================================
